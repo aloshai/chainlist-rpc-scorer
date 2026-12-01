@@ -1,16 +1,16 @@
 {
   "chainId": 10,
   "name": "OP Mainnet",
-  "updatedAt": "2026-12-01T09:10:20.953Z",
+  "updatedAt": "2026-12-01T09:40:16.823Z",
   "rpcs": [
     {
       "url": "https://rpc.driftguard.live/op",
       "tracking": "none",
-      "score": 100,
+      "score": 97.6,
       "alive": true,
       "latencyMs": {
-        "p50": 85,
-        "p95": 101
+        "p50": 217,
+        "p95": 560
       },
       "blockLag": 0,
       "rateLimit": {
@@ -18,50 +18,8 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 100,
+        "latency": 94,
         "freshness": 100,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://op.api.pocket.network",
-      "tracking": "none",
-      "score": 96.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 143,
-        "p95": 1035
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 98,
-        "freshness": 90,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://optimism-rpc.publicnode.com",
-      "tracking": "none",
-      "score": 94,
-      "alive": true,
-      "latencyMs": {
-        "p50": 86,
-        "p95": 316
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
         "rateLimit": 100
       },
       "errorKind": null
@@ -69,31 +27,32 @@
     {
       "url": "https://optimism.rpc.sentio.xyz",
       "tracking": "limited",
-      "score": 94,
+      "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 78,
-        "p95": 79
+        "p50": 69,
+        "p95": 82
       },
-      "blockLag": 2,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 80,
+        "freshness": 90,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://mainnet.optimism.io",
-      "score": 92.8,
+      "url": "https://op.api.pocket.network",
+      "tracking": "none",
+      "score": 93.2,
       "alive": true,
       "latencyMs": {
-        "p50": 151,
-        "p95": 554
+        "p50": 135,
+        "p95": 915
       },
       "blockLag": 2,
       "rateLimit": {
@@ -101,8 +60,69 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 97,
+        "latency": 98,
         "freshness": 80,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://optimism-rpc.blockreq.com/v1/rpc/public",
+      "score": 91.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 49,
+        "p95": 452
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 25,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 83
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://optimism-rpc.publicnode.com",
+      "tracking": "none",
+      "score": 91,
+      "alive": true,
+      "latencyMs": {
+        "p50": 49,
+        "p95": 435
+      },
+      "blockLag": 3,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 70,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://mainnet.optimism.io",
+      "score": 90.2,
+      "alive": true,
+      "latencyMs": {
+        "p50": 146,
+        "p95": 582
+      },
+      "blockLag": 3,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 98,
+        "freshness": 70,
         "rateLimit": 100
       },
       "errorKind": null
@@ -110,20 +130,20 @@
     {
       "url": "https://gateway.tenderly.co/public/optimism",
       "tracking": "yes",
-      "score": 84.1,
+      "score": 81.1,
       "alive": true,
       "latencyMs": {
-        "p50": 47,
-        "p95": 323
+        "p50": 54,
+        "p95": 634
       },
-      "blockLag": 2,
+      "blockLag": 3,
       "rateLimit": {
         "sustainableRps": 20,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 80,
+        "freshness": 70,
         "rateLimit": 67
       },
       "errorKind": "rate_limit"
@@ -131,53 +151,11 @@
     {
       "url": "https://optimism.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 79,
+      "score": 76,
       "alive": true,
       "latencyMs": {
-        "p50": 58,
-        "p95": 332
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 15,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
-        "rateLimit": 50
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://public-op-mainnet.fastnode.io",
-      "tracking": "none",
-      "score": 75.7,
-      "alive": true,
-      "latencyMs": {
-        "p50": 154,
-        "p95": 183
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 97,
-        "freshness": 90,
-        "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://xrpc.cl/optimism",
-      "tracking": "none",
-      "score": 73.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 236,
-        "p95": 671
+        "p50": 56,
+        "p95": 667
       },
       "blockLag": 3,
       "rateLimit": {
@@ -185,50 +163,51 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 93,
+        "latency": 100,
         "freshness": 70,
         "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://10.rpc.thirdweb.com",
-      "tracking": "yes",
-      "score": 70,
+      "url": "https://xrpc.cl/optimism",
+      "tracking": "none",
+      "score": 68.1,
       "alive": true,
       "latencyMs": {
-        "p50": 82,
-        "p95": 182
+        "p50": 239,
+        "p95": 278
       },
-      "blockLag": 0,
+      "blockLag": 3,
       "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
+        "sustainableRps": 10,
+        "throttled": false
       },
       "subScores": {
-        "latency": 100,
-        "freshness": 100,
-        "rateLimit": 0
+        "latency": 93,
+        "freshness": 70,
+        "rateLimit": 33
       },
-      "errorKind": "rate_limit"
+      "errorKind": null
     },
     {
-      "url": "https://optimism-rpc.blockreq.com/v1/rpc/public",
-      "score": 67.6,
+      "url": "https://public-op-mainnet.fastnode.io",
+      "tracking": "none",
+      "score": 67.9,
       "alive": true,
       "latencyMs": {
-        "p50": 206,
-        "p95": 206
+        "p50": 151,
+        "p95": 161
       },
-      "blockLag": 0,
+      "blockLag": 2,
       "rateLimit": {
-        "sustainableRps": 0,
+        "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
-        "freshness": 100,
-        "rateLimit": 0
+        "latency": 97,
+        "freshness": 80,
+        "rateLimit": 17
       },
       "errorKind": "rate_limit"
     },
@@ -238,8 +217,8 @@
       "score": 67,
       "alive": true,
       "latencyMs": {
-        "p50": 51,
-        "p95": 51
+        "p50": 57,
+        "p95": 60
       },
       "blockLag": 1,
       "rateLimit": {
@@ -254,13 +233,34 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/optimism",
+      "url": "https://api-optimism-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
       "tracking": "limited",
-      "score": 63.6,
+      "score": 66.2,
       "alive": true,
       "latencyMs": {
-        "p50": 123,
-        "p95": 123
+        "p50": 133,
+        "p95": 133
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 98,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/optimism",
+      "tracking": "limited",
+      "score": 62.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 163,
+        "p95": 163
       },
       "blockLag": 2,
       "rateLimit": {
@@ -268,7 +268,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 99,
+        "latency": 97,
         "freshness": 80,
         "rateLimit": 0
       },
@@ -470,21 +470,6 @@
       "errorKind": "network"
     },
     {
-      "url": "https://api-optimism-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
       "url": "https://opt-mainnet.g.alchemy.com/v2/demo",
       "tracking": "yes",
       "score": 0,
@@ -528,6 +513,21 @@
         "rateLimit": 0
       },
       "errorKind": "network"
+    },
+    {
+      "url": "https://10.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
     }
   ]
 }
