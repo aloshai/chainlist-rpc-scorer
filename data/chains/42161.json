@@ -1,48 +1,131 @@
 {
   "chainId": 42161,
   "name": "Arbitrum One",
-  "updatedAt": "2026-12-01T03:11:19.304Z",
+  "updatedAt": "2026-12-01T03:43:59.298Z",
   "rpcs": [
     {
-      "url": "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
-      "score": 79,
+      "url": "https://arb-one.api.pocket.network",
+      "tracking": "none",
+      "score": 86,
       "alive": true,
       "latencyMs": {
-        "p50": 60,
-        "p95": 475
+        "p50": 192,
+        "p95": 1402
       },
-      "blockLag": 2,
+      "blockLag": 4,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 95,
+        "freshness": 60,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://arbitrum-one-rpc.blockreq.com/v1/rpc/public",
+      "score": 81.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 115,
+        "p95": 196
+      },
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
+        "latency": 99,
+        "freshness": 90,
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://api.blockvectra.com/v1/arb_mainnet/public",
+      "score": 77.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 193,
+        "p95": 233
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 95,
+        "freshness": 100,
+        "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc-arbitrum.blockmachine.io",
+      "tracking": "none",
+      "score": 73.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 89,
+        "p95": 91
+      },
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
         "latency": 100,
         "freshness": 80,
-        "rateLimit": 50
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://42161.rpc.thirdweb.com",
       "tracking": "yes",
-      "score": 75.1,
+      "score": 73.9,
       "alive": true,
       "latencyMs": {
-        "p50": 105,
-        "p95": 596
+        "p50": 30,
+        "p95": 154
       },
-      "blockLag": 0,
+      "blockLag": 2,
       "rateLimit": {
-        "sustainableRps": 5,
+        "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 100,
-        "rateLimit": 17
+        "freshness": 80,
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://arbitrum-one.rpc.sentio.xyz",
+      "tracking": "limited",
+      "score": 73,
+      "alive": true,
+      "latencyMs": {
+        "p50": 18,
+        "p95": 22
+      },
+      "blockLag": 9,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 10,
+        "rateLimit": 100
+      },
+      "errorKind": null
     },
     {
       "url": "https://arbitrum-one-rpc.publicnode.com",
@@ -50,10 +133,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 60,
-        "p95": 907
+        "p50": 103,
+        "p95": 458
       },
-      "blockLag": 47,
+      "blockLag": 32,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -71,10 +154,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 42,
-        "p95": 53
+        "p50": 52,
+        "p95": 74
       },
-      "blockLag": 37,
+      "blockLag": 25,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -92,10 +175,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 84,
-        "p95": 964
+        "p50": 75,
+        "p95": 517
       },
-      "blockLag": 49,
+      "blockLag": 34,
       "rateLimit": {
         "sustainableRps": 30,
         "throttled": true
@@ -113,31 +196,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 82,
-        "p95": 864
+        "p50": 78,
+        "p95": 576
       },
-      "blockLag": 47,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://arbitrum-one.rpc.sentio.xyz",
-      "tracking": "limited",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 97,
-        "p95": 106
-      },
-      "blockLag": 15,
+      "blockLag": 32,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -154,37 +216,16 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 53,
-        "p95": 59
+        "p50": 75,
+        "p95": 96
       },
-      "blockLag": 56,
+      "blockLag": 38,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://arb-one.api.pocket.network",
-      "tracking": "none",
-      "score": 68.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 176,
-        "p95": 1764
-      },
-      "blockLag": 14,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 96,
         "freshness": 0,
         "rateLimit": 100
       },
@@ -193,124 +234,62 @@
     {
       "url": "https://arbitrum.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 64.9,
+      "score": 60.1,
       "alive": true,
       "latencyMs": {
-        "p50": 47,
-        "p95": 1214
+        "p50": 78,
+        "p95": 739
       },
-      "blockLag": 31,
+      "blockLag": 20,
       "rateLimit": {
-        "sustainableRps": 25,
+        "sustainableRps": 20,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 0,
-        "rateLimit": 83
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://api.blockvectra.com/v1/arb_mainnet/public",
-      "score": 62.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 169,
-        "p95": 182
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 80,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc-arbitrum.blockmachine.io",
-      "tracking": "none",
-      "score": 61,
-      "alive": true,
-      "latencyMs": {
-        "p50": 60,
-        "p95": 87
-      },
-      "blockLag": 8,
-      "rateLimit": {
-        "sustainableRps": 15,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 20,
-        "rateLimit": 50
+        "rateLimit": 67
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://public.1rpc.io/arb",
       "tracking": "none",
-      "score": 55,
+      "score": 59.7,
       "alive": true,
       "latencyMs": {
-        "p50": 86,
-        "p95": 130
+        "p50": 123,
+        "p95": 401
       },
-      "blockLag": 57,
+      "blockLag": 40,
       "rateLimit": {
-        "sustainableRps": 15,
+        "sustainableRps": 20,
         "throttled": true
       },
       "subScores": {
-        "latency": 100,
+        "latency": 99,
         "freshness": 0,
-        "rateLimit": 50
+        "rateLimit": 67
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://public-arb-mainnet.fastnode.io",
       "tracking": "none",
-      "score": 48.3,
+      "score": 53.5,
       "alive": true,
       "latencyMs": {
-        "p50": 180,
-        "p95": 188
+        "p50": 206,
+        "p95": 240
       },
-      "blockLag": 18,
+      "blockLag": 8,
       "rateLimit": {
         "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
-        "latency": 96,
-        "freshness": 0,
-        "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://xrpc.cl/arbitrum",
-      "tracking": "none",
-      "score": 47.1,
-      "alive": true,
-      "latencyMs": {
-        "p50": 231,
-        "p95": 664
-      },
-      "blockLag": 45,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 93,
-        "freshness": 0,
+        "latency": 94,
+        "freshness": 20,
         "rateLimit": 33
       },
       "errorKind": "rate_limit"
@@ -318,19 +297,40 @@
     {
       "url": "https://rpc.swiftnodes.io/rpc/arbitrum",
       "tracking": "limited",
-      "score": 39.6,
+      "score": 50.8,
       "alive": true,
       "latencyMs": {
-        "p50": 126,
-        "p95": 126
+        "p50": 156,
+        "p95": 156
       },
-      "blockLag": 13,
+      "blockLag": 6,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 99,
+        "latency": 97,
+        "freshness": 40,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://arb-one-mainnet.gateway.tatum.io",
+      "tracking": "yes",
+      "score": 40,
+      "alive": true,
+      "latencyMs": {
+        "p50": 16,
+        "p95": 24
+      },
+      "blockLag": 16,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -339,19 +339,19 @@
     {
       "url": "https://api.zan.top/arb-one",
       "tracking": "limited",
-      "score": 37.6,
+      "score": 38.4,
       "alive": true,
       "latencyMs": {
-        "p50": 206,
-        "p95": 1508
+        "p50": 170,
+        "p95": 971
       },
-      "blockLag": 38,
+      "blockLag": 27,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
+        "latency": 96,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -360,19 +360,40 @@
     {
       "url": "https://arbitrum.meowrpc.com",
       "tracking": "none",
-      "score": 16.4,
+      "score": 38,
       "alive": true,
       "latencyMs": {
-        "p50": 1229,
-        "p95": 1229
+        "p50": 186,
+        "p95": 186
       },
-      "blockLag": 44,
+      "blockLag": 32,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 41,
+        "latency": 95,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://xrpc.cl/arbitrum",
+      "tracking": "none",
+      "score": 36.4,
+      "alive": true,
+      "latencyMs": {
+        "p50": 267,
+        "p95": 835
+      },
+      "blockLag": 31,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 91,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -421,7 +442,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "network"
+      "errorKind": "timeout"
     },
     {
       "url": "https://rpc.hostdefi.com/api/rpc/arbitrum",
@@ -515,21 +536,6 @@
     },
     {
       "url": "https://arb-mainnet.g.alchemy.com/v2/demo",
-      "tracking": "yes",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://arb-one-mainnet.gateway.tatum.io",
       "tracking": "yes",
       "score": 0,
       "alive": false,
