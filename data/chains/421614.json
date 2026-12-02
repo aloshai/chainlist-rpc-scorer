@@ -1,7 +1,7 @@
 {
   "chainId": 421614,
   "name": "Arbitrum Sepolia",
-  "updatedAt": "2026-12-02T02:42:28.879Z",
+  "updatedAt": "2026-12-02T03:10:15.128Z",
   "rpcs": [
     {
       "url": "https://arbitrum-sepolia-testnet.api.pocket.network",
@@ -9,8 +9,8 @@
       "score": 99.2,
       "alive": true,
       "latencyMs": {
-        "p50": 134,
-        "p95": 512
+        "p50": 144,
+        "p95": 513
       },
       "blockLag": 0,
       "rateLimit": {
@@ -29,8 +29,8 @@
       "score": 88,
       "alive": true,
       "latencyMs": {
-        "p50": 59,
-        "p95": 67
+        "p50": 44,
+        "p95": 63
       },
       "blockLag": 4,
       "rateLimit": {
@@ -46,20 +46,20 @@
     },
     {
       "url": "https://sepolia-rollup.arbitrum.io/rpc",
-      "score": 85,
+      "score": 79,
       "alive": true,
       "latencyMs": {
-        "p50": 30,
-        "p95": 36
+        "p50": 25,
+        "p95": 30
       },
-      "blockLag": 5,
+      "blockLag": 7,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 50,
+        "freshness": 30,
         "rateLimit": 100
       },
       "errorKind": null
@@ -67,21 +67,42 @@
     {
       "url": "https://arbitrum-sepolia.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 67.9,
+      "score": 73,
       "alive": true,
       "latencyMs": {
-        "p50": 40,
-        "p95": 148
+        "p50": 39,
+        "p95": 226
       },
       "blockLag": 4,
       "rateLimit": {
-        "sustainableRps": 10,
+        "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 60,
-        "rateLimit": 33
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://arbitrum-sepolia.drpc.org",
+      "tracking": "none",
+      "score": 58,
+      "alive": true,
+      "latencyMs": {
+        "p50": 67,
+        "p95": 67
+      },
+      "blockLag": 4,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 60,
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -99,21 +120,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://arbitrum-sepolia.drpc.org",
-      "tracking": "none",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://lb.routeme.sh/rpc/evm/421614",
