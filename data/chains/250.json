@@ -1,16 +1,16 @@
 {
   "chainId": 250,
   "name": "Fantom Opera",
-  "updatedAt": "2026-12-02T09:40:31.359Z",
+  "updatedAt": "2026-12-02T10:08:59.060Z",
   "rpcs": [
     {
       "url": "https://fantom.api.pocket.network",
       "tracking": "none",
-      "score": 98.8,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 155,
-        "p95": 648
+        "p50": 112,
+        "p95": 1038
       },
       "blockLag": 0,
       "rateLimit": {
@@ -18,19 +18,41 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 97,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://rpcapi.fantom.network",
-      "score": 79.1,
+      "url": "https://fantom.drpc.org",
+      "tracking": "none",
+      "score": 90.1,
       "alive": true,
       "latencyMs": {
-        "p50": 142,
-        "p95": 536
+        "p50": 43,
+        "p95": 189
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 20,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 67
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://250.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 79.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 108,
+        "p95": 713
       },
       "blockLag": 0,
       "rateLimit": {
@@ -38,19 +60,19 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.fantom.network",
-      "score": 79.1,
+      "url": "https://rpcapi.fantom.network",
+      "score": 79.5,
       "alive": true,
       "latencyMs": {
-        "p50": 141,
-        "p95": 466
+        "p50": 120,
+        "p95": 414
       },
       "blockLag": 0,
       "rateLimit": {
@@ -58,7 +80,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 33
       },
@@ -66,94 +88,72 @@
     },
     {
       "url": "https://rpc2.fantom.network",
-      "score": 74.3,
+      "score": 79.5,
       "alive": true,
       "latencyMs": {
-        "p50": 137,
-        "p95": 453
+        "p50": 123,
+        "p95": 445
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 5,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 98,
-        "freshness": 100,
-        "rateLimit": 17
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc3.fantom.network",
-      "score": 74.3,
-      "alive": true,
-      "latencyMs": {
-        "p50": 141,
-        "p95": 516
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 5,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 98,
-        "freshness": 100,
-        "rateLimit": 17
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://fantom.drpc.org",
-      "tracking": "none",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 25,
-        "p95": 28
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 100,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://250.rpc.thirdweb.com",
-      "tracking": "yes",
-      "score": 69.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 115,
-        "p95": 143
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 0,
+        "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
         "latency": 99,
         "freshness": 100,
-        "rateLimit": 0
+        "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc3.fantom.network",
+      "score": 79.5,
+      "alive": true,
+      "latencyMs": {
+        "p50": 120,
+        "p95": 426
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 100,
+        "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.fantom.network",
+      "score": 74.7,
+      "alive": true,
+      "latencyMs": {
+        "p50": 121,
+        "p95": 434
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 100,
+        "rateLimit": 17
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://fantom.api.onfinality.io/public",
       "tracking": "limited",
-      "score": 67.6,
+      "score": 69.2,
       "alive": true,
       "latencyMs": {
-        "p50": 205,
-        "p95": 205
+        "p50": 137,
+        "p95": 137
       },
       "blockLag": 0,
       "rateLimit": {
@@ -161,7 +161,28 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
+        "latency": 98,
+        "freshness": 100,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://api.zan.top/ftm-mainnet",
+      "tracking": "limited",
+      "score": 48,
+      "alive": true,
+      "latencyMs": {
+        "p50": 1136,
+        "p95": 1136
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 45,
         "freshness": 100,
         "rateLimit": 0
       },
@@ -241,21 +262,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://api.zan.top/ftm-mainnet",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://rpc.owlracle.info/ftm/70d38ce1826c4a60bb2a8e05a6c8b20f",
