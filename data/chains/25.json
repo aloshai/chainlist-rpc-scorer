@@ -1,24 +1,45 @@
 {
   "chainId": 25,
   "name": "Cronos Mainnet",
-  "updatedAt": "2026-12-03T06:15:42.117Z",
+  "updatedAt": "2026-12-03T06:53:08.984Z",
   "rpcs": [
     {
-      "url": "https://evm.cronos.com",
-      "score": 97.6,
+      "url": "https://25.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 85,
       "alive": true,
       "latencyMs": {
-        "p50": 206,
-        "p95": 729
+        "p50": 96,
+        "p95": 1686
       },
       "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 15,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://evm.cronos.com",
+      "score": 84.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 261,
+        "p95": 980
+      },
+      "blockLag": 4,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
-        "latency": 94,
-        "freshness": 100,
+        "latency": 92,
+        "freshness": 60,
         "rateLimit": 100
       },
       "errorKind": null
@@ -26,60 +47,20 @@
     {
       "url": "https://cronos-evm-rpc.publicnode.com",
       "tracking": "none",
-      "score": 85,
+      "score": 76,
       "alive": true,
       "latencyMs": {
-        "p50": 102,
-        "p95": 118
+        "p50": 17,
+        "p95": 214
       },
-      "blockLag": 5,
+      "blockLag": 8,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 50,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://evm.cronos.org",
-      "score": 84.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 124,
-        "p95": 143
-      },
-      "blockLag": 5,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 99,
-        "freshness": 50,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc.vvs.finance",
-      "score": 84.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 123,
-        "p95": 239
-      },
-      "blockLag": 5,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 99,
-        "freshness": 50,
+        "freshness": 20,
         "rateLimit": 100
       },
       "errorKind": null
@@ -90,10 +71,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 22,
-        "p95": 89
+        "p50": 78,
+        "p95": 82
       },
-      "blockLag": 45,
+      "blockLag": 13,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -106,43 +87,83 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/cronos",
-      "tracking": "limited",
-      "score": 54.4,
+      "url": "https://evm.cronos.org",
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 270,
-        "p95": 270
+        "p50": 87,
+        "p95": 144
       },
-      "blockLag": 4,
+      "blockLag": 10,
       "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
+        "sustainableRps": 40,
+        "throttled": false
       },
       "subScores": {
-        "latency": 91,
-        "freshness": 60,
-        "rateLimit": 0
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
       },
-      "errorKind": "rate_limit"
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc.vvs.finance",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 91,
+        "p95": 224
+      },
+      "blockLag": 10,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
     },
     {
       "url": "https://cronos.drpc.org",
       "tracking": "none",
-      "score": 52,
+      "score": 51.1,
       "alive": true,
       "latencyMs": {
-        "p50": 53,
-        "p95": 167
+        "p50": 39,
+        "p95": 219
       },
-      "blockLag": 6,
+      "blockLag": 8,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 20,
+        "rateLimit": 17
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/cronos",
+      "tracking": "limited",
+      "score": 35.4,
+      "alive": true,
+      "latencyMs": {
+        "p50": 452,
+        "p95": 452
+      },
+      "blockLag": 9,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 100,
-        "freshness": 40,
+        "latency": 81,
+        "freshness": 10,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -209,21 +230,6 @@
     },
     {
       "url": "https://api-cronos-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-      "tracking": "yes",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://25.rpc.thirdweb.com",
       "tracking": "yes",
       "score": 0,
       "alive": false,
