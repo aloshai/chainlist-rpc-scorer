@@ -1,16 +1,15 @@
 {
   "chainId": 43113,
   "name": "Avalanche Fuji Testnet",
-  "updatedAt": "2026-12-04T13:07:09.210Z",
+  "updatedAt": "2026-12-04T13:33:24.004Z",
   "rpcs": [
     {
-      "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
-      "tracking": "none",
+      "url": "https://api.avax-test.network/ext/bc/C/rpc",
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 46,
-        "p95": 127
+        "p50": 102,
+        "p95": 126
       },
       "blockLag": 0,
       "rateLimit": {
@@ -19,6 +18,27 @@
       },
       "subScores": {
         "latency": 100,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
+      "tracking": "none",
+      "score": 99.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 112,
+        "p95": 389
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -27,43 +47,23 @@
     {
       "url": "https://avalanche-fuji.drpc.org",
       "tracking": "none",
-      "score": 100,
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 23,
-        "p95": 172
+        "p50": 43,
+        "p95": 59
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 0,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 100,
-        "rateLimit": 100
+        "rateLimit": 0
       },
-      "errorKind": null
-    },
-    {
-      "url": "https://api.avax-test.network/ext/bc/C/rpc",
-      "score": 100,
-      "alive": true,
-      "latencyMs": {
-        "p50": 57,
-        "p95": 147
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 100,
-        "rateLimit": 100
-      },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://api.zan.top/avax-fuji/ext/bc/C/rpc",
@@ -71,8 +71,8 @@
       "score": 67.6,
       "alive": true,
       "latencyMs": {
-        "p50": 214,
-        "p95": 216
+        "p50": 209,
+        "p95": 763
       },
       "blockLag": 0,
       "rateLimit": {
