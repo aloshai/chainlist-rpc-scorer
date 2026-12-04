@@ -1,15 +1,35 @@
 {
   "chainId": 338,
   "name": "Cronos Testnet",
-  "updatedAt": "2026-12-04T21:05:44.147Z",
+  "updatedAt": "2026-12-04T21:33:05.523Z",
   "rpcs": [
     {
       "url": "https://evm-t3.cronos.com",
-      "score": 81.6,
+      "score": 91.6,
       "alive": true,
       "latencyMs": {
-        "p50": 979,
-        "p95": 1033
+        "p50": 223,
+        "p95": 874
+      },
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 94,
+        "freshness": 80,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://evm-t3.cronos.org",
+      "score": 80.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 1012,
+        "p95": 1227
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,7 +37,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 54,
+        "latency": 52,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -25,43 +45,23 @@
     },
     {
       "url": "https://cronos-testnet.drpc.org",
-      "score": 70,
+      "score": 44.8,
       "alive": true,
       "latencyMs": {
-        "p50": 41,
-        "p95": 50
+        "p50": 150,
+        "p95": 150
       },
-      "blockLag": 12,
+      "blockLag": 8,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 0,
+        "throttled": true
       },
       "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
+        "latency": 97,
+        "freshness": 20,
+        "rateLimit": 0
       },
-      "errorKind": null
-    },
-    {
-      "url": "https://evm-t3.cronos.org",
-      "score": 67.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 939,
-        "p95": 965
-      },
-      "blockLag": 5,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 56,
-        "freshness": 50,
-        "rateLimit": 100
-      },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://endpoints.omniatech.io/v1/cronos/testnet/public",
