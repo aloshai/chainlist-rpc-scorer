@@ -1,7 +1,7 @@
 {
   "chainId": 100,
   "name": "Gnosis",
-  "updatedAt": "2026-12-05T07:06:50.064Z",
+  "updatedAt": "2026-12-05T07:33:17.509Z",
   "rpcs": [
     {
       "url": "https://gnosis-rpc.publicnode.com",
@@ -9,8 +9,8 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 63,
-        "p95": 353
+        "p50": 15,
+        "p95": 79
       },
       "blockLag": 0,
       "rateLimit": {
@@ -29,29 +29,29 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 44,
-        "p95": 324
+        "p50": 15,
+        "p95": 197
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 30,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 100,
         "rateLimit": 100
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://gnosis.api.pocket.network",
       "tracking": "none",
-      "score": 99.2,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 137,
-        "p95": 917
+        "p50": 113,
+        "p95": 390
       },
       "blockLag": 0,
       "rateLimit": {
@@ -59,7 +59,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 98,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -68,11 +68,11 @@
     {
       "url": "https://rpc.gnosis.gateway.fm",
       "tracking": "yes",
-      "score": 98.4,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 173,
-        "p95": 532
+        "p50": 125,
+        "p95": 466
       },
       "blockLag": 0,
       "rateLimit": {
@@ -80,7 +80,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 96,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -89,11 +89,11 @@
     {
       "url": "https://rpc.ap-southeast-1.gateway.fm/v4/gnosis/non-archival/mainnet",
       "tracking": "yes",
-      "score": 98.4,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 169,
-        "p95": 205
+        "p50": 121,
+        "p95": 472
       },
       "blockLag": 0,
       "rateLimit": {
@@ -101,7 +101,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 96,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -109,11 +109,11 @@
     },
     {
       "url": "https://rpc.gnosischain.com",
-      "score": 98.4,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 172,
-        "p95": 549
+        "p50": 120,
+        "p95": 608
       },
       "blockLag": 0,
       "rateLimit": {
@@ -121,11 +121,32 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 96,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
+    },
+    {
+      "url": "https://100.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 85,
+      "alive": true,
+      "latencyMs": {
+        "p50": 89,
+        "p95": 539
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 15,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://gnosis.drpc.org",
@@ -133,8 +154,8 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 47,
-        "p95": 330
+        "p50": 33,
+        "p95": 308
       },
       "blockLag": 0,
       "rateLimit": {
@@ -143,27 +164,6 @@
       },
       "subScores": {
         "latency": 100,
-        "freshness": 100,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://100.rpc.thirdweb.com",
-      "tracking": "yes",
-      "score": 67.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 225,
-        "p95": 225
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 93,
         "freshness": 100,
         "rateLimit": 0
       },
@@ -182,7 +182,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "network"
+      "errorKind": "timeout"
     },
     {
       "url": "https://lb.routeme.sh/rpc/evm/100",
