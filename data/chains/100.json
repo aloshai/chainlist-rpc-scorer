@@ -1,7 +1,7 @@
 {
   "chainId": 100,
   "name": "Gnosis",
-  "updatedAt": "2026-12-05T04:07:00.851Z",
+  "updatedAt": "2026-12-05T04:33:06.412Z",
   "rpcs": [
     {
       "url": "https://gnosis-rpc.publicnode.com",
@@ -9,8 +9,8 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 52,
-        "p95": 145
+        "p50": 36,
+        "p95": 60
       },
       "blockLag": 0,
       "rateLimit": {
@@ -29,29 +29,29 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 40,
-        "p95": 429
+        "p50": 28,
+        "p95": 145
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 35,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 100,
         "rateLimit": 100
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://gnosis.api.pocket.network",
       "tracking": "none",
-      "score": 99.2,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 141,
-        "p95": 621
+        "p50": 118,
+        "p95": 519
       },
       "blockLag": 0,
       "rateLimit": {
@@ -59,7 +59,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 98,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -71,8 +71,8 @@
       "score": 98.8,
       "alive": true,
       "latencyMs": {
-        "p50": 153,
-        "p95": 345
+        "p50": 161,
+        "p95": 232
       },
       "blockLag": 0,
       "rateLimit": {
@@ -87,12 +87,13 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.gnosischain.com",
+      "url": "https://rpc.gnosis.gateway.fm",
+      "tracking": "yes",
       "score": 98.4,
       "alive": true,
       "latencyMs": {
-        "p50": 172,
-        "p95": 615
+        "p50": 173,
+        "p95": 275
       },
       "blockLag": 0,
       "rateLimit": {
@@ -107,13 +108,12 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.gnosis.gateway.fm",
-      "tracking": "yes",
-      "score": 98,
+      "url": "https://rpc.gnosischain.com",
+      "score": 98.4,
       "alive": true,
       "latencyMs": {
-        "p50": 196,
-        "p95": 402
+        "p50": 179,
+        "p95": 194
       },
       "blockLag": 0,
       "rateLimit": {
@@ -121,41 +121,41 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 95,
+        "latency": 96,
         "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/gnosis",
-      "tracking": "limited",
-      "score": 65,
+      "url": "https://gnosis.drpc.org",
+      "tracking": "none",
+      "score": 79.9,
       "alive": true,
       "latencyMs": {
-        "p50": 201,
-        "p95": 201
+        "p50": 32,
+        "p95": 34
       },
-      "blockLag": 1,
+      "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 0,
+        "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 90,
-        "rateLimit": 0
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://100.rpc.thirdweb.com",
       "tracking": "yes",
-      "score": 62.4,
+      "score": 61.6,
       "alive": true,
       "latencyMs": {
-        "p50": 468,
-        "p95": 475
+        "p50": 493,
+        "p95": 493
       },
       "blockLag": 0,
       "rateLimit": {
@@ -163,23 +163,8 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 81,
+        "latency": 79,
         "freshness": 100,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://gnosis.drpc.org",
-      "tracking": "none",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -197,7 +182,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "timeout"
+      "errorKind": "network"
     },
     {
       "url": "https://lb.routeme.sh/rpc/evm/100",
@@ -246,6 +231,21 @@
     },
     {
       "url": "https://gnosis.api.onfinality.io/public",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/gnosis",
       "tracking": "limited",
       "score": 0,
       "alive": false,
