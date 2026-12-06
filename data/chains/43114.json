@@ -1,18 +1,81 @@
 {
   "chainId": 43114,
   "name": "Avalanche C-Chain",
-  "updatedAt": "2026-12-06T03:33:28.721Z",
+  "updatedAt": "2026-12-06T04:07:12.213Z",
   "rpcs": [
+    {
+      "url": "https://rpc.driftguard.live/avax",
+      "tracking": "none",
+      "score": 74,
+      "alive": true,
+      "latencyMs": {
+        "p50": 1340,
+        "p95": 1775
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 35,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://avalanche.rpc.sentio.xyz",
+      "tracking": "limited",
+      "score": 73,
+      "alive": true,
+      "latencyMs": {
+        "p50": 88,
+        "p95": 90
+      },
+      "blockLag": 9,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 10,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://avax.api.pocket.network",
+      "tracking": "none",
+      "score": 72.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 112,
+        "p95": 434
+      },
+      "blockLag": 9,
+      "rateLimit": {
+        "sustainableRps": 30,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 10,
+        "rateLimit": 100
+      },
+      "errorKind": "rate_limit"
+    },
     {
       "url": "https://avalanche-c-chain-rpc.publicnode.com",
       "tracking": "none",
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 14,
-        "p95": 17
+        "p50": 21,
+        "p95": 41
       },
-      "blockLag": 25,
+      "blockLag": 10,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -30,31 +93,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 35,
-        "p95": 40
+        "p50": 40,
+        "p95": 50
       },
-      "blockLag": 25,
-      "rateLimit": {
-        "sustainableRps": 35,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://avalanche.rpc.sentio.xyz",
-      "tracking": "limited",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 77,
-        "p95": 83
-      },
-      "blockLag": 24,
+      "blockLag": 10,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -71,10 +113,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 31,
-        "p95": 33
+        "p50": 28,
+        "p95": 102
       },
-      "blockLag": 26,
+      "blockLag": 12,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -87,46 +129,45 @@
       "errorKind": null
     },
     {
-      "url": "https://avax.api.pocket.network",
-      "tracking": "none",
-      "score": 69.6,
+      "url": "https://43114.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 61.9,
       "alive": true,
       "latencyMs": {
-        "p50": 123,
-        "p95": 408
+        "p50": 104,
+        "p95": 249
       },
-      "blockLag": 24,
+      "blockLag": 6,
       "rateLimit": {
-        "sustainableRps": 30,
+        "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
-        "latency": 99,
-        "freshness": 0,
-        "rateLimit": 100
+        "latency": 100,
+        "freshness": 40,
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.driftguard.live/avax",
-      "tracking": "none",
-      "score": 60,
+      "url": "https://api.blockvectra.com/v1/avax_mainnet/public",
+      "score": 58.5,
       "alive": true,
       "latencyMs": {
-        "p50": 3640,
-        "p95": 4395
+        "p50": 123,
+        "p95": 137
       },
-      "blockLag": 0,
+      "blockLag": 7,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 10,
+        "throttled": true
       },
       "subScores": {
-        "latency": 0,
-        "freshness": 100,
-        "rateLimit": 100
+        "latency": 99,
+        "freshness": 30,
+        "rateLimit": 33
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://avalanche-mainnet.gateway.tenderly.co",
@@ -134,10 +175,10 @@
       "score": 55,
       "alive": true,
       "latencyMs": {
-        "p50": 12,
-        "p95": 21
+        "p50": 17,
+        "p95": 51
       },
-      "blockLag": 25,
+      "blockLag": 10,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
@@ -152,41 +193,63 @@
     {
       "url": "https://xrpc.cl/avalanche",
       "tracking": "none",
-      "score": 52.5,
+      "score": 51.8,
       "alive": true,
       "latencyMs": {
-        "p50": 462,
-        "p95": 637
+        "p50": 244,
+        "p95": 403
       },
-      "blockLag": 24,
+      "blockLag": 10,
       "rateLimit": {
-        "sustainableRps": 20,
+        "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
-        "latency": 81,
+        "latency": 92,
         "freshness": 0,
-        "rateLimit": 67
+        "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://api.blockvectra.com/v1/avax_mainnet/public",
-      "score": 49.5,
+      "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc",
+      "tracking": "yes",
+      "score": 42.8,
       "alive": true,
       "latencyMs": {
-        "p50": 126,
-        "p95": 437
+        "p50": 247,
+        "p95": 413
       },
-      "blockLag": 24,
+      "blockLag": 8,
       "rateLimit": {
-        "sustainableRps": 10,
+        "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 99,
-        "freshness": 0,
-        "rateLimit": 33
+        "latency": 92,
+        "freshness": 20,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/avalanche",
+      "tracking": "limited",
+      "score": 41.4,
+      "alive": true,
+      "latencyMs": {
+        "p50": 174,
+        "p95": 469
+      },
+      "blockLag": 9,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 96,
+        "freshness": 10,
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -196,58 +259,16 @@
       "score": 40,
       "alive": true,
       "latencyMs": {
-        "p50": 76,
-        "p95": 76
+        "p50": 108,
+        "p95": 108
       },
-      "blockLag": 26,
+      "blockLag": 10,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://spectrum-01.simplystaking.xyz/avalanche-mn-rpc/ext/bc/C/rpc",
-      "tracking": "yes",
-      "score": 36.8,
-      "alive": true,
-      "latencyMs": {
-        "p50": 243,
-        "p95": 404
-      },
-      "blockLag": 24,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 92,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc.swiftnodes.io/rpc/avalanche",
-      "tracking": "limited",
-      "score": 35.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 305,
-        "p95": 305
-      },
-      "blockLag": 24,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 89,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -390,21 +411,6 @@
     },
     {
       "url": "https://avax-mainnet.gateway.tatum.io",
-      "tracking": "yes",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://43114.rpc.thirdweb.com",
       "tracking": "yes",
       "score": 0,
       "alive": false,
