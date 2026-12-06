@@ -1,7 +1,7 @@
 {
   "chainId": 11155420,
   "name": "OP Sepolia Testnet",
-  "updatedAt": "2026-12-06T05:06:27.479Z",
+  "updatedAt": "2026-12-06T05:33:33.822Z",
   "rpcs": [
     {
       "url": "https://sepolia.optimism.io",
@@ -9,7 +9,7 @@
       "alive": true,
       "latencyMs": {
         "p50": 108,
-        "p95": 123
+        "p95": 127
       },
       "blockLag": 0,
       "rateLimit": {
@@ -26,21 +26,41 @@
     {
       "url": "https://optimism-sepolia.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 76.9,
+      "score": 85,
       "alive": true,
       "latencyMs": {
-        "p50": 11,
-        "p95": 65
+        "p50": 14,
+        "p95": 103
       },
-      "blockLag": 1,
+      "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 10,
+        "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 90,
-        "rateLimit": 33
+        "freshness": 100,
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://optimism-sepolia.drpc.org",
+      "score": 85,
+      "alive": true,
+      "latencyMs": {
+        "p50": 36,
+        "p95": 37
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 15,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
@@ -122,20 +142,6 @@
     {
       "url": "https://optimism-sepolia.api.onfinality.io/public",
       "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://optimism-sepolia.drpc.org",
       "score": 0,
       "alive": false,
       "latencyMs": null,
