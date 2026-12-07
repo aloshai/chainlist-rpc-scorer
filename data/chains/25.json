@@ -1,15 +1,15 @@
 {
   "chainId": 25,
   "name": "Cronos Mainnet",
-  "updatedAt": "2026-12-07T03:09:11.354Z",
+  "updatedAt": "2026-12-07T03:37:20.199Z",
   "rpcs": [
     {
-      "url": "https://evm.cronos.com",
-      "score": 97.6,
+      "url": "https://evm.cronos.org",
+      "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 208,
-        "p95": 674
+        "p50": 86,
+        "p95": 485
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,7 +17,27 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 94,
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc.vvs.finance",
+      "score": 100,
+      "alive": true,
+      "latencyMs": {
+        "p50": 93,
+        "p95": 454
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -26,20 +46,20 @@
     {
       "url": "https://cronos-evm-rpc.publicnode.com",
       "tracking": "none",
-      "score": 85,
+      "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 85,
-        "p95": 302
+        "p50": 19,
+        "p95": 504
       },
-      "blockLag": 5,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 50,
+        "freshness": 90,
         "rateLimit": 100
       },
       "errorKind": null
@@ -47,63 +67,64 @@
     {
       "url": "https://cronos.rpc.sentio.xyz",
       "tracking": "limited",
-      "score": 82,
+      "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 17,
-        "p95": 20
+        "p50": 84,
+        "p95": 90
       },
-      "blockLag": 6,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 40,
+        "freshness": 90,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://evm.cronos.org",
-      "score": 78.6,
+      "url": "https://evm.cronos.com",
+      "score": 96.8,
       "alive": true,
       "latencyMs": {
-        "p50": 122,
-        "p95": 365
+        "p50": 250,
+        "p95": 284
       },
-      "blockLag": 7,
+      "blockLag": 0,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
-        "latency": 99,
-        "freshness": 30,
+        "latency": 92,
+        "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://rpc.vvs.finance",
-      "score": 78.6,
+      "url": "https://rpc.swiftnodes.io/rpc/cronos",
+      "tracking": "limited",
+      "score": 63.8,
       "alive": true,
       "latencyMs": {
-        "p50": 127,
-        "p95": 298
+        "p50": 257,
+        "p95": 257
       },
-      "blockLag": 7,
+      "blockLag": 1,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 0,
+        "throttled": true
       },
       "subScores": {
-        "latency": 99,
-        "freshness": 30,
-        "rateLimit": 100
+        "latency": 92,
+        "freshness": 90,
+        "rateLimit": 0
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://public.1rpc.io/cro",
@@ -118,7 +139,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "network"
+      "errorKind": "timeout"
     },
     {
       "url": "https://cronos.drpc.org",
@@ -166,21 +187,6 @@
       "errorKind": "network"
     },
     {
-      "url": "https://rpc.swiftnodes.io/rpc/cronos",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
       "url": "https://cro-mainnet.gateway.tatum.io",
       "tracking": "yes",
       "score": 0,
@@ -223,7 +229,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "rate_limit"
+      "errorKind": "rpc_error"
     },
     {
       "url": "https://rpc.nebkas.ro",
