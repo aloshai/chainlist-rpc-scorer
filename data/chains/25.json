@@ -1,15 +1,15 @@
 {
   "chainId": 25,
   "name": "Cronos Mainnet",
-  "updatedAt": "2026-12-10T23:07:16.779Z",
+  "updatedAt": "2026-12-10T23:33:43.777Z",
   "rpcs": [
     {
       "url": "https://evm.cronos.com",
-      "score": 82,
+      "score": 81.6,
       "alive": true,
       "latencyMs": {
-        "p50": 959,
-        "p95": 1047
+        "p50": 973,
+        "p95": 1042
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,7 +17,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 55,
+        "latency": 54,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -29,10 +29,31 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 54,
-        "p95": 419
+        "p50": 59,
+        "p95": 739
       },
-      "blockLag": 11,
+      "blockLag": 14,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://cronos.rpc.sentio.xyz",
+      "tracking": "limited",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 96,
+        "p95": 101
+      },
+      "blockLag": 14,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -49,10 +70,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 85,
-        "p95": 319
+        "p50": 90,
+        "p95": 680
       },
-      "blockLag": 13,
+      "blockLag": 16,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -65,15 +86,14 @@
       "errorKind": null
     },
     {
-      "url": "https://cronos.rpc.sentio.xyz",
-      "tracking": "limited",
+      "url": "https://rpc.vvs.finance",
       "score": 69.6,
       "alive": true,
       "latencyMs": {
-        "p50": 116,
-        "p95": 123
+        "p50": 117,
+        "p95": 773
       },
-      "blockLag": 10,
+      "blockLag": 14,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -86,42 +106,42 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.vvs.finance",
-      "score": 69.2,
+      "url": "https://cronos-rpc.blockreq.com/v1/rpc/public",
+      "score": 60.1,
       "alive": true,
       "latencyMs": {
-        "p50": 131,
-        "p95": 211
+        "p50": 62,
+        "p95": 222
       },
-      "blockLag": 11,
+      "blockLag": 13,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 20,
+        "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 0,
-        "rateLimit": 100
+        "rateLimit": 67
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://rpc.swiftnodes.io/rpc/cronos",
       "tracking": "limited",
-      "score": 44,
+      "score": 32.4,
       "alive": true,
       "latencyMs": {
-        "p50": 203,
-        "p95": 1162
+        "p50": 457,
+        "p95": 550
       },
-      "blockLag": 8,
+      "blockLag": 13,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 20,
+        "latency": 81,
+        "freshness": 0,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -229,7 +249,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "rpc_error"
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://rpc.nebkas.ro",
@@ -244,20 +264,6 @@
         "rateLimit": 0
       },
       "errorKind": "timeout"
-    },
-    {
-      "url": "https://cronos-rpc.blockreq.com/v1/rpc/public",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     }
   ]
 }
