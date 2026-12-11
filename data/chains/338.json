@@ -1,15 +1,35 @@
 {
   "chainId": 338,
   "name": "Cronos Testnet",
-  "updatedAt": "2026-12-11T17:06:55.193Z",
+  "updatedAt": "2026-12-11T17:34:01.044Z",
   "rpcs": [
     {
       "url": "https://evm-t3.cronos.org",
-      "score": 80.4,
+      "score": 83.6,
       "alive": true,
       "latencyMs": {
-        "p50": 1034,
-        "p95": 1127
+        "p50": 306,
+        "p95": 322
+      },
+      "blockLag": 4,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 89,
+        "freshness": 60,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://evm-t3.cronos.com",
+      "score": 82.4,
+      "alive": true,
+      "latencyMs": {
+        "p50": 939,
+        "p95": 983
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,52 +37,11 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 51,
+        "latency": 56,
         "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
-    },
-    {
-      "url": "https://evm-t3.cronos.com",
-      "score": 69.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 714,
-        "p95": 755
-      },
-      "blockLag": 6,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 68,
-        "freshness": 40,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://cro-testnet.gateway.tatum.io",
-      "tracking": "yes",
-      "score": 39.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 125,
-        "p95": 125
-      },
-      "blockLag": 11,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 99,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://endpoints.omniatech.io/v1/cronos/testnet/public",
@@ -82,6 +61,21 @@
     {
       "url": "https://lb.routeme.sh/rpc/evm/338",
       "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://cro-testnet.gateway.tatum.io",
+      "tracking": "yes",
       "score": 0,
       "alive": false,
       "latencyMs": null,
