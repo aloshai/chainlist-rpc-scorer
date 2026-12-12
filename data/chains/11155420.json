@@ -1,15 +1,15 @@
 {
   "chainId": 11155420,
   "name": "OP Sepolia Testnet",
-  "updatedAt": "2026-12-12T16:07:49.307Z",
+  "updatedAt": "2026-12-12T16:34:42.068Z",
   "rpcs": [
     {
       "url": "https://sepolia.optimism.io",
       "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 111,
-        "p95": 135
+        "p50": 114,
+        "p95": 197
       },
       "blockLag": 0,
       "rateLimit": {
@@ -24,13 +24,33 @@
       "errorKind": null
     },
     {
+      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "score": 87.1,
+      "alive": true,
+      "latencyMs": {
+        "p50": 47,
+        "p95": 96
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 20,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 67
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://optimism-sepolia.gateway.tenderly.co",
       "tracking": "yes",
       "score": 82,
       "alive": true,
       "latencyMs": {
-        "p50": 16,
-        "p95": 113
+        "p50": 18,
+        "p95": 59
       },
       "blockLag": 1,
       "rateLimit": {
@@ -47,20 +67,20 @@
     {
       "url": "https://api.zan.top/opt-sepolia",
       "tracking": "limited",
-      "score": 67.2,
+      "score": 64.2,
       "alive": true,
       "latencyMs": {
-        "p50": 233,
-        "p95": 237
+        "p50": 234,
+        "p95": 234
       },
-      "blockLag": 0,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
         "latency": 93,
-        "freshness": 100,
+        "freshness": 90,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -142,20 +162,6 @@
     },
     {
       "url": "https://optimism-sepolia.drpc.org",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
       "score": 0,
       "alive": false,
       "latencyMs": null,
