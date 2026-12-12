@@ -1,15 +1,15 @@
 {
   "chainId": 97,
   "name": "BNB Smart Chain Testnet",
-  "updatedAt": "2026-12-12T03:08:41.463Z",
+  "updatedAt": "2026-12-12T03:39:14.163Z",
   "rpcs": [
     {
       "url": "https://data-seed-prebsc-2-s3.bnbchain.org:8545",
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 19,
-        "p95": 27
+        "p50": 13,
+        "p95": 14
       },
       "blockLag": 0,
       "rateLimit": {
@@ -24,12 +24,32 @@
       "errorKind": null
     },
     {
+      "url": "https://data-seed-prebsc-2-s2.bnbchain.org:8545",
+      "score": 97,
+      "alive": true,
+      "latencyMs": {
+        "p50": 9,
+        "p95": 13
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
       "url": "https://data-seed-prebsc-1-s3.bnbchain.org:8545",
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 12,
-        "p95": 28
+        "p50": 9,
+        "p95": 15
       },
       "blockLag": 1,
       "rateLimit": {
@@ -48,28 +68,8 @@
       "score": 94,
       "alive": true,
       "latencyMs": {
-        "p50": 6,
-        "p95": 11
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://data-seed-prebsc-2-s2.bnbchain.org:8545",
-      "score": 94,
-      "alive": true,
-      "latencyMs": {
-        "p50": 7,
-        "p95": 9
+        "p50": 10,
+        "p95": 12
       },
       "blockLag": 2,
       "rateLimit": {
@@ -89,8 +89,8 @@
       "score": 91,
       "alive": true,
       "latencyMs": {
-        "p50": 17,
-        "p95": 35
+        "p50": 19,
+        "p95": 38
       },
       "blockLag": 3,
       "rateLimit": {
@@ -111,7 +111,7 @@
       "alive": true,
       "latencyMs": {
         "p50": 77,
-        "p95": 88
+        "p95": 85
       },
       "blockLag": 3,
       "rateLimit": {
@@ -130,8 +130,8 @@
       "score": 91,
       "alive": true,
       "latencyMs": {
-        "p50": 6,
-        "p95": 11
+        "p50": 9,
+        "p95": 9
       },
       "blockLag": 3,
       "rateLimit": {
@@ -150,7 +150,7 @@
       "score": 91,
       "alive": true,
       "latencyMs": {
-        "p50": 6,
+        "p50": 9,
         "p95": 12
       },
       "blockLag": 3,
@@ -166,13 +166,34 @@
       "errorKind": null
     },
     {
+      "url": "https://api.zan.top/bsc-testnet",
+      "tracking": "limited",
+      "score": 64.2,
+      "alive": true,
+      "latencyMs": {
+        "p50": 233,
+        "p95": 236
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 93,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://bnb-testnet.api.onfinality.io/public",
       "tracking": "limited",
       "score": 61,
       "alive": true,
       "latencyMs": {
-        "p50": 16,
-        "p95": 16
+        "p50": 10,
+        "p95": 10
       },
       "blockLag": 3,
       "rateLimit": {
@@ -181,27 +202,6 @@
       },
       "subScores": {
         "latency": 100,
-        "freshness": 70,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://bsc-testnet.drpc.org",
-      "tracking": "none",
-      "score": 59.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 170,
-        "p95": 170
-      },
-      "blockLag": 3,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 96,
         "freshness": 70,
         "rateLimit": 0
       },
@@ -221,6 +221,21 @@
         "rateLimit": 0
       },
       "errorKind": "timeout"
+    },
+    {
+      "url": "https://bsc-testnet.drpc.org",
+      "tracking": "none",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://lb.routeme.sh/rpc/evm/97",
@@ -251,21 +266,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://api.zan.top/bsc-testnet",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://bsc-testnet.4everland.org/v1/37fa9972c1b1cd5fab542c7bdd4cde2f",
