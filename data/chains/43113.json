@@ -1,15 +1,16 @@
 {
   "chainId": 43113,
   "name": "Avalanche Fuji Testnet",
-  "updatedAt": "2026-12-12T11:33:53.888Z",
+  "updatedAt": "2026-12-12T12:10:23.244Z",
   "rpcs": [
     {
-      "url": "https://api.avax-test.network/ext/bc/C/rpc",
+      "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
+      "tracking": "none",
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 93,
-        "p95": 111
+        "p50": 86,
+        "p95": 108
       },
       "blockLag": 0,
       "rateLimit": {
@@ -24,13 +25,12 @@
       "errorKind": null
     },
     {
-      "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
-      "tracking": "none",
-      "score": 99.6,
+      "url": "https://api.avax-test.network/ext/bc/C/rpc",
+      "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 114,
-        "p95": 121
+        "p50": 99,
+        "p95": 137
       },
       "blockLag": 0,
       "rateLimit": {
@@ -38,7 +38,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 99,
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -50,8 +50,8 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 41,
-        "p95": 47
+        "p50": 44,
+        "p95": 146
       },
       "blockLag": 0,
       "rateLimit": {
@@ -60,6 +60,27 @@
       },
       "subScores": {
         "latency": 100,
+        "freshness": 100,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://api.zan.top/avax-fuji/ext/bc/C/rpc",
+      "tracking": "limited",
+      "score": 68,
+      "alive": true,
+      "latencyMs": {
+        "p50": 192,
+        "p95": 192
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 95,
         "freshness": 100,
         "rateLimit": 0
       },
@@ -109,21 +130,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://api.zan.top/avax-fuji/ext/bc/C/rpc",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://avalanchetestapi.terminet.io/ext/bc/C/rpc",
