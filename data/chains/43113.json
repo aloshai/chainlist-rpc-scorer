@@ -1,7 +1,7 @@
 {
   "chainId": 43113,
   "name": "Avalanche Fuji Testnet",
-  "updatedAt": "2026-12-13T13:06:19.030Z",
+  "updatedAt": "2026-12-13T13:33:29.492Z",
   "rpcs": [
     {
       "url": "https://avalanche-fuji-c-chain-rpc.publicnode.com",
@@ -9,8 +9,28 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 86,
-        "p95": 98
+        "p50": 66,
+        "p95": 191
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://api.avax-test.network/ext/bc/C/rpc",
+      "score": 100,
+      "alive": true,
+      "latencyMs": {
+        "p50": 81,
+        "p95": 405
       },
       "blockLag": 0,
       "rateLimit": {
@@ -27,43 +47,23 @@
     {
       "url": "https://avalanche-fuji.drpc.org",
       "tracking": "none",
-      "score": 100,
+      "score": 94.9,
       "alive": true,
       "latencyMs": {
-        "p50": 48,
-        "p95": 53
+        "p50": 53,
+        "p95": 54
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 25,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 100,
-        "rateLimit": 100
+        "rateLimit": 83
       },
-      "errorKind": null
-    },
-    {
-      "url": "https://api.avax-test.network/ext/bc/C/rpc",
-      "score": 99.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 114,
-        "p95": 120
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 99,
-        "freshness": 100,
-        "rateLimit": 100
-      },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://endpoints.omniatech.io/v1/avax/fuji/public",
