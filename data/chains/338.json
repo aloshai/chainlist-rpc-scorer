@@ -1,15 +1,35 @@
 {
   "chainId": 338,
   "name": "Cronos Testnet",
-  "updatedAt": "2026-12-14T05:09:15.148Z",
+  "updatedAt": "2026-12-14T05:39:57.920Z",
   "rpcs": [
+    {
+      "url": "https://evm-t3.cronos.com",
+      "score": 96,
+      "alive": true,
+      "latencyMs": {
+        "p50": 293,
+        "p95": 1012
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 90,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
     {
       "url": "https://evm-t3.cronos.org",
       "score": 81.6,
       "alive": true,
       "latencyMs": {
-        "p50": 973,
-        "p95": 1072
+        "p50": 969,
+        "p95": 994
       },
       "blockLag": 0,
       "rateLimit": {
@@ -24,24 +44,25 @@
       "errorKind": null
     },
     {
-      "url": "https://evm-t3.cronos.com",
-      "score": 78,
+      "url": "https://lb.routeme.sh/rpc/evm/338",
+      "tracking": "limited",
+      "score": 42.6,
       "alive": true,
       "latencyMs": {
-        "p50": 868,
-        "p95": 909
+        "p50": 396,
+        "p95": 396
       },
-      "blockLag": 2,
+      "blockLag": 7,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 0,
+        "throttled": true
       },
       "subScores": {
-        "latency": 60,
-        "freshness": 80,
-        "rateLimit": 100
+        "latency": 84,
+        "freshness": 30,
+        "rateLimit": 0
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://endpoints.omniatech.io/v1/cronos/testnet/public",
@@ -57,21 +78,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://lb.routeme.sh/rpc/evm/338",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://cro-testnet.gateway.tatum.io",
