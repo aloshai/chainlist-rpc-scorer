@@ -1,15 +1,15 @@
 {
   "chainId": 11155420,
   "name": "OP Sepolia Testnet",
-  "updatedAt": "2026-12-15T10:07:39.407Z",
+  "updatedAt": "2026-12-15T10:35:46.839Z",
   "rpcs": [
     {
       "url": "https://sepolia.optimism.io",
       "score": 98.4,
       "alive": true,
       "latencyMs": {
-        "p50": 177,
-        "p95": 220
+        "p50": 176,
+        "p95": 250
       },
       "blockLag": 0,
       "rateLimit": {
@@ -24,13 +24,33 @@
       "errorKind": null
     },
     {
+      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "score": 94.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 87,
+        "p95": 147
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 25,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 83
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://optimism-sepolia.gateway.tenderly.co",
       "tracking": "yes",
       "score": 79.9,
       "alive": true,
       "latencyMs": {
-        "p50": 79,
-        "p95": 122
+        "p50": 80,
+        "p95": 182
       },
       "blockLag": 0,
       "rateLimit": {
@@ -41,26 +61,6 @@
         "latency": 100,
         "freshness": 100,
         "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://optimism-sepolia.drpc.org",
-      "score": 67,
-      "alive": true,
-      "latencyMs": {
-        "p50": 30,
-        "p95": 31
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -155,7 +155,7 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "url": "https://optimism-sepolia.drpc.org",
       "score": 0,
       "alive": false,
       "latencyMs": null,
