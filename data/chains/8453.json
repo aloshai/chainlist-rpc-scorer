@@ -1,15 +1,15 @@
 {
   "chainId": 8453,
   "name": "Base",
-  "updatedAt": "2026-12-17T04:34:02.951Z",
+  "updatedAt": "2026-12-17T05:05:54.259Z",
   "rpcs": [
     {
       "url": "https://rpc.baseazul.dev",
-      "score": 100,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 75,
-        "p95": 335
+        "p50": 127,
+        "p95": 256
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,7 +17,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 100,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
@@ -26,23 +26,44 @@
     {
       "url": "https://base.daybreak-rpc.network",
       "tracking": "limited",
-      "score": 86,
+      "score": 84.6,
       "alive": true,
       "latencyMs": {
-        "p50": 194,
-        "p95": 419
+        "p50": 121,
+        "p95": 490
       },
-      "blockLag": 4,
+      "blockLag": 5,
       "rateLimit": {
-        "sustainableRps": 35,
+        "sustainableRps": 30,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 60,
+        "latency": 99,
+        "freshness": 50,
         "rateLimit": 100
       },
       "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.degenprotocol.io/base",
+      "tracking": "none",
+      "score": 78.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 122,
+        "p95": 219
+      },
+      "blockLag": 7,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 30,
+        "rateLimit": 100
+      },
+      "errorKind": null
     },
     {
       "url": "https://base-rpc.publicnode.com",
@@ -50,31 +71,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 107,
-        "p95": 326
+        "p50": 21,
+        "p95": 413
       },
-      "blockLag": 27,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc.degenprotocol.io/base",
-      "tracking": "none",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 59,
-        "p95": 72
-      },
-      "blockLag": 18,
+      "blockLag": 16,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -92,10 +92,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 72,
-        "p95": 84
+        "p50": 101,
+        "p95": 124
       },
-      "blockLag": 17,
+      "blockLag": 12,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -108,43 +108,22 @@
       "errorKind": null
     },
     {
-      "url": "https://base.gateway.tenderly.co",
+      "url": "https://8453.rpc.thirdweb.com",
       "tracking": "yes",
-      "score": 70,
+      "score": 69.6,
       "alive": true,
       "latencyMs": {
-        "p50": 73,
-        "p95": 511
+        "p50": 111,
+        "p95": 159
       },
-      "blockLag": 28,
-      "rateLimit": {
-        "sustainableRps": 30,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://api.blockvectra.com/v1/base_mainnet/public",
-      "tracking": "limited",
-      "score": 65,
-      "alive": true,
-      "latencyMs": {
-        "p50": 192,
-        "p95": 199
-      },
-      "blockLag": 1,
+      "blockLag": 0,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 90,
+        "latency": 99,
+        "freshness": 100,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -152,21 +131,63 @@
     {
       "url": "https://base.api.pocket.network",
       "tracking": "none",
-      "score": 62.3,
+      "score": 66.1,
       "alive": true,
       "latencyMs": {
-        "p50": 146,
-        "p95": 1179
+        "p50": 107,
+        "p95": 675
       },
-      "blockLag": 9,
+      "blockLag": 8,
       "rateLimit": {
         "sustainableRps": 20,
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
-        "freshness": 10,
+        "latency": 100,
+        "freshness": 20,
         "rateLimit": 67
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://api.blockvectra.com/v1/base_mainnet/public",
+      "tracking": "limited",
+      "score": 60.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 120,
+        "p95": 120
+      },
+      "blockLag": 3,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 70,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.driftguard.live/base",
+      "tracking": "none",
+      "score": 55,
+      "alive": true,
+      "latencyMs": {
+        "p50": 47,
+        "p95": 76
+      },
+      "blockLag": 5,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 50,
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -176,10 +197,10 @@
       "score": 55,
       "alive": true,
       "latencyMs": {
-        "p50": 66,
-        "p95": 71
+        "p50": 12,
+        "p95": 12
       },
-      "blockLag": 32,
+      "blockLag": 21,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
@@ -196,10 +217,10 @@
       "score": 49.9,
       "alive": true,
       "latencyMs": {
-        "p50": 83,
-        "p95": 594
+        "p50": 19,
+        "p95": 444
       },
-      "blockLag": 28,
+      "blockLag": 19,
       "rateLimit": {
         "sustainableRps": 10,
         "throttled": true
@@ -212,64 +233,22 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.driftguard.live/base",
-      "tracking": "none",
-      "score": 48.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 147,
-        "p95": 178
-      },
-      "blockLag": 7,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 98,
-        "freshness": 30,
-        "rateLimit": 0
-      },
-      "errorKind": null
-    },
-    {
       "url": "https://rpc-base.blockmachine.io",
       "tracking": "none",
-      "score": 46,
+      "score": 48.1,
       "alive": true,
       "latencyMs": {
-        "p50": 106,
-        "p95": 566
+        "p50": 17,
+        "p95": 292
       },
-      "blockLag": 8,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 20,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://base-mainnet.public.blastapi.io",
-      "tracking": "limited",
-      "score": 45.1,
-      "alive": true,
-      "latencyMs": {
-        "p50": 94,
-        "p95": 94
-      },
-      "blockLag": 28,
+      "blockLag": 9,
       "rateLimit": {
         "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 0,
+        "freshness": 10,
         "rateLimit": 17
       },
       "errorKind": "rate_limit"
@@ -280,10 +259,10 @@
       "score": 42.7,
       "alive": true,
       "latencyMs": {
-        "p50": 210,
-        "p95": 497
+        "p50": 216,
+        "p95": 228
       },
-      "blockLag": 28,
+      "blockLag": 26,
       "rateLimit": {
         "sustainableRps": 5,
         "throttled": true
@@ -296,43 +275,64 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://base.meowrpc.com",
+      "url": "https://public.1rpc.io/base",
       "tracking": "none",
-      "score": 38.4,
+      "score": 40,
       "alive": true,
       "latencyMs": {
-        "p50": 175,
-        "p95": 175
+        "p50": 26,
+        "p95": 27
       },
-      "blockLag": 28,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://api.zan.top/base-mainnet",
-      "tracking": "limited",
-      "score": 38,
-      "alive": true,
-      "latencyMs": {
-        "p50": 188,
-        "p95": 193
-      },
-      "blockLag": 25,
+      "blockLag": 27,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
+        "latency": 100,
         "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://base.gateway.tenderly.co",
+      "tracking": "yes",
+      "score": 34.4,
+      "alive": true,
+      "latencyMs": {
+        "p50": 375,
+        "p95": 375
+      },
+      "blockLag": 17,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 86,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/base",
+      "tracking": "limited",
+      "score": 33,
+      "alive": true,
+      "latencyMs": {
+        "p50": 1145,
+        "p95": 1145
+      },
+      "blockLag": 5,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 45,
+        "freshness": 50,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -353,7 +353,7 @@
       "errorKind": "network"
     },
     {
-      "url": "https://public.1rpc.io/base",
+      "url": "https://base.meowrpc.com",
       "tracking": "none",
       "score": 0,
       "alive": false,
@@ -365,7 +365,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "rate_limit"
+      "errorKind": "rpc_error"
     },
     {
       "url": "https://base.drpc.org",
@@ -443,7 +443,37 @@
       "errorKind": "rate_limit"
     },
     {
+      "url": "https://base-mainnet.public.blastapi.io",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://base.api.onfinality.io/public",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://api.zan.top/base-mainnet",
       "tracking": "limited",
       "score": 0,
       "alive": false,
@@ -474,21 +504,6 @@
     },
     {
       "url": "https://api-base-mainnet-archive.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc.swiftnodes.io/rpc/base",
       "tracking": "limited",
       "score": 0,
       "alive": false,
@@ -549,21 +564,6 @@
     },
     {
       "url": "https://base.rpc.blxrbdn.com",
-      "tracking": "yes",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://8453.rpc.thirdweb.com",
       "tracking": "yes",
       "score": 0,
       "alive": false,
