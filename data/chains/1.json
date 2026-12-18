@@ -1,16 +1,36 @@
 {
   "chainId": 1,
   "name": "Ethereum Mainnet",
-  "updatedAt": "2026-12-18T12:35:18.842Z",
+  "updatedAt": "2026-12-18T13:05:35.736Z",
   "rpcs": [
     {
-      "url": "https://eth.drpc.org",
+      "url": "https://rpc.flashbots.net/fast",
+      "score": 100,
+      "alive": true,
+      "latencyMs": {
+        "p50": 26,
+        "p95": 717
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://eth.blocktailor.com",
       "tracking": "none",
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 30,
-        "p95": 64
+        "p50": 83,
+        "p95": 87
       },
       "blockLag": 1,
       "rateLimit": {
@@ -30,8 +50,8 @@
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 42,
-        "p95": 54
+        "p50": 83,
+        "p95": 133
       },
       "blockLag": 1,
       "rateLimit": {
@@ -46,12 +66,13 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.flashbots.net/fast",
-      "score": 97,
+      "url": "https://cloudflare-eth.com",
+      "tracking": "yes",
+      "score": 96.6,
       "alive": true,
       "latencyMs": {
-        "p50": 66,
-        "p95": 191
+        "p50": 113,
+        "p95": 369
       },
       "blockLag": 1,
       "rateLimit": {
@@ -59,28 +80,7 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://eth.blocktailor.com",
-      "tracking": "none",
-      "score": 95.8,
-      "alive": true,
-      "latencyMs": {
-        "p50": 152,
-        "p95": 173
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 97,
+        "latency": 99,
         "freshness": 90,
         "rateLimit": 100
       },
@@ -92,8 +92,29 @@
       "score": 94,
       "alive": true,
       "latencyMs": {
-        "p50": 89,
-        "p95": 544
+        "p50": 16,
+        "p95": 520
+      },
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 80,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc.flashbots.net",
+      "tracking": "none",
+      "score": 94,
+      "alive": true,
+      "latencyMs": {
+        "p50": 18,
+        "p95": 354
       },
       "blockLag": 2,
       "rateLimit": {
@@ -113,8 +134,8 @@
       "score": 94,
       "alive": true,
       "latencyMs": {
-        "p50": 12,
-        "p95": 571
+        "p50": 28,
+        "p95": 613
       },
       "blockLag": 2,
       "rateLimit": {
@@ -134,8 +155,8 @@
       "score": 94,
       "alive": true,
       "latencyMs": {
-        "p50": 73,
-        "p95": 74
+        "p50": 9,
+        "p95": 13
       },
       "blockLag": 2,
       "rateLimit": {
@@ -150,55 +171,34 @@
       "errorKind": null
     },
     {
-      "url": "https://cloudflare-eth.com",
-      "tracking": "yes",
-      "score": 94,
-      "alive": true,
-      "latencyMs": {
-        "p50": 66,
-        "p95": 233
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc.flashbots.net",
+      "url": "https://ethereum-json-rpc.stakely.io",
       "tracking": "none",
-      "score": 93.6,
+      "score": 91.1,
       "alive": true,
       "latencyMs": {
-        "p50": 113,
-        "p95": 279
+        "p50": 146,
+        "p95": 294
       },
-      "blockLag": 2,
+      "blockLag": 1,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 25,
+        "throttled": true
       },
       "subScores": {
-        "latency": 99,
-        "freshness": 80,
-        "rateLimit": 100
+        "latency": 98,
+        "freshness": 90,
+        "rateLimit": 83
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://ethereum.public.blockpi.network/v1/rpc/public",
       "tracking": "limited",
-      "score": 89,
+      "score": 91,
       "alive": true,
       "latencyMs": {
-        "p50": 481,
-        "p95": 708
+        "p50": 393,
+        "p95": 1025
       },
       "blockLag": 1,
       "rateLimit": {
@@ -206,41 +206,20 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 80,
+        "latency": 85,
         "freshness": 90,
         "rateLimit": 100
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://eth-mainnet.public.blastapi.io",
-      "tracking": "limited",
-      "score": 87.1,
-      "alive": true,
-      "latencyMs": {
-        "p50": 109,
-        "p95": 471
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 20,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 67
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://mainnet.gateway.tenderly.co",
+      "url": "https://gateway.tenderly.co/public/mainnet",
       "tracking": "yes",
       "score": 87.1,
       "alive": true,
       "latencyMs": {
-        "p50": 91,
-        "p95": 156
+        "p50": 14,
+        "p95": 18
       },
       "blockLag": 1,
       "rateLimit": {
@@ -257,11 +236,11 @@
     {
       "url": "https://eth.api.pocket.network",
       "tracking": "none",
-      "score": 85.5,
+      "score": 86.7,
       "alive": true,
       "latencyMs": {
-        "p50": 168,
-        "p95": 707
+        "p50": 118,
+        "p95": 704
       },
       "blockLag": 1,
       "rateLimit": {
@@ -269,104 +248,83 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 96,
+        "latency": 99,
         "freshness": 90,
         "rateLimit": 67
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://singapore.rpc.blxrbdn.com",
+      "tracking": "yes",
+      "score": 82,
+      "alive": true,
+      "latencyMs": {
+        "p50": 47,
+        "p95": 166
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 15,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://public-eth.nownodes.io",
       "tracking": "yes",
-      "score": 85.1,
+      "score": 81.6,
       "alive": true,
       "latencyMs": {
-        "p50": 187,
-        "p95": 192
+        "p50": 114,
+        "p95": 134
       },
       "blockLag": 1,
       "rateLimit": {
-        "sustainableRps": 20,
+        "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
+        "latency": 99,
         "freshness": 90,
-        "rateLimit": 67
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://eth.rpc.blxrbdn.com",
-      "tracking": "yes",
-      "score": 84.1,
-      "alive": true,
-      "latencyMs": {
-        "p50": 101,
-        "p95": 545
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 20,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
-        "rateLimit": 67
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://ethereum-json-rpc.stakely.io",
-      "tracking": "none",
-      "score": 82.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 776,
-        "p95": 2594
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 35,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 64,
-        "freshness": 90,
-        "rateLimit": 100
+        "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://virginia.rpc.blxrbdn.com",
       "tracking": "yes",
-      "score": 77,
+      "score": 79.2,
       "alive": true,
       "latencyMs": {
-        "p50": 192,
-        "p95": 236
+        "p50": 228,
+        "p95": 267
       },
-      "blockLag": 2,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 80,
+        "latency": 93,
+        "freshness": 90,
         "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://gateway.tenderly.co/public/mainnet",
-      "tracking": "yes",
+      "url": "https://eth-mainnet.public.blastapi.io",
+      "tracking": "limited",
       "score": 76.9,
       "alive": true,
       "latencyMs": {
-        "p50": 92,
-        "p95": 114
+        "p50": 24,
+        "p95": 188
       },
       "blockLag": 1,
       "rateLimit": {
@@ -381,54 +339,54 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.mevblocker.io/fullprivacy",
-      "score": 75.3,
-      "alive": true,
-      "latencyMs": {
-        "p50": 185,
-        "p95": 197
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 90,
-        "rateLimit": 33
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc.mevblocker.io",
-      "tracking": "none",
-      "score": 74.9,
-      "alive": true,
-      "latencyMs": {
-        "p50": 200,
-        "p95": 410
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 95,
-        "freshness": 90,
-        "rateLimit": 33
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://uk.rpc.blxrbdn.com",
+      "url": "https://eth.rpc.blxrbdn.com",
       "tracking": "yes",
-      "score": 73.5,
+      "score": 76.9,
       "alive": true,
       "latencyMs": {
-        "p50": 117,
-        "p95": 193
+        "p50": 12,
+        "p95": 166
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.mevblocker.io/noreverts",
+      "score": 74.7,
+      "alive": true,
+      "latencyMs": {
+        "p50": 125,
+        "p95": 152
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 100,
+        "rateLimit": 17
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://public.1rpc.io/eth",
+      "tracking": "none",
+      "score": 72.7,
+      "alive": true,
+      "latencyMs": {
+        "p50": 152,
+        "p95": 191
       },
       "blockLag": 2,
       "rateLimit": {
@@ -436,7 +394,28 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 99,
+        "latency": 97,
+        "freshness": 80,
+        "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://xrpc.cl/eth",
+      "tracking": "none",
+      "score": 72.3,
+      "alive": true,
+      "latencyMs": {
+        "p50": 170,
+        "p95": 189
+      },
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 96,
         "freshness": 80,
         "rateLimit": 33
       },
@@ -448,8 +427,8 @@
       "score": 72.1,
       "alive": true,
       "latencyMs": {
-        "p50": 83,
-        "p95": 88
+        "p50": 31,
+        "p95": 197
       },
       "blockLag": 1,
       "rateLimit": {
@@ -464,13 +443,13 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc-eth.blockmachine.io",
+      "url": "https://eth.blockrazor.xyz/fullprivacy",
       "tracking": "none",
       "score": 72.1,
       "alive": true,
       "latencyMs": {
-        "p50": 95,
-        "p95": 444
+        "p50": 29,
+        "p95": 32
       },
       "blockLag": 1,
       "rateLimit": {
@@ -481,59 +460,38 @@
         "latency": 100,
         "freshness": 90,
         "rateLimit": 17
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://xrpc.cl/eth",
-      "tracking": "none",
-      "score": 71.9,
-      "alive": true,
-      "latencyMs": {
-        "p50": 197,
-        "p95": 247
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 95,
-        "freshness": 80,
-        "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://one.valve.city/rpc/vk_demo/evm/1",
-      "tracking": "none",
-      "score": 70.3,
-      "alive": true,
-      "latencyMs": {
-        "p50": 274,
-        "p95": 742
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 91,
-        "freshness": 80,
-        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://api.blockvectra.com/v1/eth_mainnet/public",
       "tracking": "limited",
+      "score": 71.3,
+      "alive": true,
+      "latencyMs": {
+        "p50": 133,
+        "p95": 149
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 98,
+        "freshness": 90,
+        "rateLimit": 17
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://uk.rpc.blxrbdn.com",
+      "tracking": "yes",
       "score": 70.1,
       "alive": true,
       "latencyMs": {
-        "p50": 196,
-        "p95": 328
+        "p50": 199,
+        "p95": 228
       },
       "blockLag": 1,
       "rateLimit": {
@@ -548,12 +506,33 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.mevblocker.io/fast",
-      "score": 67.6,
+      "url": "https://ethras.org/public/ethereum",
+      "tracking": "limited",
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 220,
-        "p95": 226
+        "p50": 75,
+        "p95": 870
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.mevblocker.io/fullprivacy",
+      "score": 69.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 120,
+        "p95": 148
       },
       "blockLag": 0,
       "rateLimit": {
@@ -561,30 +540,30 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 94,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 0
       },
       "errorKind": null
     },
     {
-      "url": "https://eth.blockrazor.xyz/fullprivacy",
+      "url": "https://one.valve.city/rpc/vk_demo/evm/1",
       "tracking": "none",
-      "score": 67,
+      "score": 67.9,
       "alive": true,
       "latencyMs": {
-        "p50": 87,
-        "p95": 94
+        "p50": 163,
+        "p95": 737
       },
-      "blockLag": 1,
+      "blockLag": 2,
       "rateLimit": {
-        "sustainableRps": 0,
+        "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 0
+        "latency": 97,
+        "freshness": 80,
+        "rateLimit": 17
       },
       "errorKind": "rate_limit"
     },
@@ -594,8 +573,8 @@
       "score": 67,
       "alive": true,
       "latencyMs": {
-        "p50": 76,
-        "p95": 93
+        "p50": 47,
+        "p95": 53
       },
       "blockLag": 1,
       "rateLimit": {
@@ -610,55 +589,13 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://ethras.org/public/ethereum",
-      "tracking": "limited",
-      "score": 67,
-      "alive": true,
-      "latencyMs": {
-        "p50": 22,
-        "p95": 22
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://1.rpc.thirdweb.com",
-      "tracking": "yes",
-      "score": 67,
-      "alive": true,
-      "latencyMs": {
-        "p50": 42,
-        "p95": 163
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc.driftguard.live/eth",
+      "url": "https://rpc-eth.blockmachine.io",
       "tracking": "none",
-      "score": 66.2,
+      "score": 67,
       "alive": true,
       "latencyMs": {
-        "p50": 133,
-        "p95": 141
+        "p50": 25,
+        "p95": 397
       },
       "blockLag": 1,
       "rateLimit": {
@@ -666,7 +603,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 90,
         "rateLimit": 0
       },
@@ -675,123 +612,19 @@
     {
       "url": "https://ethereum-mainnet.rpc.thyme.sh/public",
       "tracking": "none",
-      "score": 65.8,
+      "score": 67,
       "alive": true,
       "latencyMs": {
-        "p50": 152,
-        "p95": 498
+        "p50": 93,
+        "p95": 918
       },
       "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 97,
-        "freshness": 90,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://api.zan.top/eth-mainnet",
-      "tracking": "limited",
-      "score": 65.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 185,
-        "p95": 185
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 90,
-        "rateLimit": 0
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc.mevblocker.io/noreverts",
-      "score": 65,
-      "alive": true,
-      "latencyMs": {
-        "p50": 189,
-        "p95": 212
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 95,
-        "freshness": 90,
-        "rateLimit": 0
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://singapore.rpc.blxrbdn.com",
-      "tracking": "yes",
-      "score": 64,
-      "alive": true,
-      "latencyMs": {
-        "p50": 65,
-        "p95": 87
-      },
-      "blockLag": 2,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 80,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://lb.routeme.sh/rpc/evm/1",
-      "tracking": "limited",
-      "score": 62.8,
-      "alive": true,
-      "latencyMs": {
-        "p50": 160,
-        "p95": 160
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 97,
-        "freshness": 80,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://eth.meowrpc.com",
-      "tracking": "none",
-      "score": 60.6,
-      "alive": true,
-      "latencyMs": {
-        "p50": 398,
-        "p95": 398
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 84,
         "freshness": 90,
         "rateLimit": 0
       },
@@ -800,11 +633,11 @@
     {
       "url": "https://rpc.swiftnodes.io/rpc/eth",
       "tracking": "limited",
-      "score": 37.4,
+      "score": 65.8,
       "alive": true,
       "latencyMs": {
-        "p50": 1505,
-        "p95": 1505
+        "p50": 166,
+        "p95": 166
       },
       "blockLag": 1,
       "rateLimit": {
@@ -812,11 +645,136 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 26,
+        "latency": 97,
         "freshness": 90,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://1.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 65,
+      "alive": true,
+      "latencyMs": {
+        "p50": 204,
+        "p95": 204
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 95,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.mevblocker.io/fast",
+      "score": 64.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 345,
+        "p95": 589
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 87,
+        "freshness": 100,
+        "rateLimit": 0
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://api.zan.top/eth-mainnet",
+      "tracking": "limited",
+      "score": 63.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 252,
+        "p95": 262
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 92,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc.mevblocker.io",
+      "tracking": "none",
+      "score": 63.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 121,
+        "p95": 484
+      },
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 99,
+        "freshness": 80,
+        "rateLimit": 0
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://mainnet.gateway.tenderly.co",
+      "tracking": "yes",
+      "score": 58.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 499,
+        "p95": 499
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 79,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://eth.meowrpc.com",
+      "tracking": "none",
+      "score": 57.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 544,
+        "p95": 704
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 77,
+        "freshness": 90,
+        "rateLimit": 0
+      },
+      "errorKind": null
     },
     {
       "url": "https://rpc.nodeflare.app/eth/public",
@@ -834,7 +792,7 @@
       "errorKind": "network"
     },
     {
-      "url": "https://public.1rpc.io/eth",
+      "url": "https://eth.drpc.org",
       "tracking": "none",
       "score": 0,
       "alive": false,
@@ -846,7 +804,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "network"
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://eth.merkle.io",
@@ -879,6 +837,21 @@
       "errorKind": "network"
     },
     {
+      "url": "https://rpc.driftguard.live/eth",
+      "tracking": "none",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://rpc.hostdefi.com/api/rpc/ethereum",
       "tracking": "limited",
       "score": 0,
@@ -892,6 +865,21 @@
         "rateLimit": 0
       },
       "errorKind": "network"
+    },
+    {
+      "url": "https://lb.routeme.sh/rpc/evm/1",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://ethereum-public.nodies.app",
