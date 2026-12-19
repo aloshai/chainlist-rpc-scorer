@@ -1,36 +1,37 @@
 {
   "chainId": 84532,
   "name": "Base Sepolia Testnet",
-  "updatedAt": "2026-12-19T13:32:51.957Z",
+  "updatedAt": "2026-12-19T14:05:12.864Z",
   "rpcs": [
     {
-      "url": "https://base-sepolia-rpc.publicnode.com",
+      "url": "https://base-sepolia.rpc.sentio.xyz",
+      "tracking": "limited",
       "score": 91,
       "alive": true,
       "latencyMs": {
-        "p50": 67,
-        "p95": 290
+        "p50": 78,
+        "p95": 80
       },
       "blockLag": 3,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 35,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 70,
         "rateLimit": 100
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://base-testnet.api.pocket.network",
       "tracking": "none",
-      "score": 89.3,
+      "score": 90.1,
       "alive": true,
       "latencyMs": {
-        "p50": 145,
-        "p95": 612
+        "p50": 109,
+        "p95": 400
       },
       "blockLag": 0,
       "rateLimit": {
@@ -38,61 +39,60 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 67
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://base-sepolia.rpc.sentio.xyz",
-      "tracking": "limited",
+      "url": "https://base-sepolia-rpc.publicnode.com",
       "score": 85,
       "alive": true,
       "latencyMs": {
-        "p50": 77,
-        "p95": 77
+        "p50": 16,
+        "p95": 42
       },
       "blockLag": 5,
       "rateLimit": {
-        "sustainableRps": 30,
-        "throttled": true
+        "sustainableRps": 40,
+        "throttled": false
       },
       "subScores": {
         "latency": 100,
         "freshness": 50,
         "rateLimit": 100
       },
-      "errorKind": "rate_limit"
+      "errorKind": null
     },
     {
-      "url": "https://sepolia.base.org",
-      "score": 73,
+      "url": "https://base-sepolia.gateway.tenderly.co",
+      "tracking": "yes",
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 56,
-        "p95": 345
+        "p50": 14,
+        "p95": 20
       },
-      "blockLag": 4,
+      "blockLag": 5,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 60,
+        "freshness": 50,
         "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://base-sepolia.gateway.tenderly.co",
-      "tracking": "yes",
+      "url": "https://sepolia.base.org",
       "score": 64.9,
       "alive": true,
       "latencyMs": {
-        "p50": 63,
-        "p95": 493
+        "p50": 14,
+        "p95": 16
       },
       "blockLag": 5,
       "rateLimit": {
@@ -107,13 +107,12 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://base-sepolia.api.onfinality.io/public",
-      "tracking": "limited",
-      "score": 47.6,
+      "url": "https://base-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "score": 58,
       "alive": true,
       "latencyMs": {
-        "p50": 601,
-        "p95": 601
+        "p50": 51,
+        "p95": 112
       },
       "blockLag": 4,
       "rateLimit": {
@@ -121,8 +120,29 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 74,
+        "latency": 100,
         "freshness": 60,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://base-sepolia.api.onfinality.io/public",
+      "tracking": "limited",
+      "score": 55,
+      "alive": true,
+      "latencyMs": {
+        "p50": 22,
+        "p95": 22
+      },
+      "blockLag": 5,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 50,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
@@ -160,20 +180,6 @@
     {
       "url": "https://base-sepolia-public.nodies.app",
       "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://base-sepolia-rpc.blockreq.com/v1/rpc/public",
       "score": 0,
       "alive": false,
       "latencyMs": null,
