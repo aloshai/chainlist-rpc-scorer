@@ -1,36 +1,15 @@
 {
   "chainId": 80002,
   "name": "Amoy",
-  "updatedAt": "2026-12-20T15:05:48.981Z",
+  "updatedAt": "2026-12-20T15:33:16.476Z",
   "rpcs": [
-    {
-      "url": "https://polygon-amoy.drpc.org",
-      "tracking": "none",
-      "score": 97,
-      "alive": true,
-      "latencyMs": {
-        "p50": 51,
-        "p95": 83
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 90,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
     {
       "url": "https://polygon-amoy-bor-rpc.publicnode.com",
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 70,
-        "p95": 111
+        "p50": 25,
+        "p95": 83
       },
       "blockLag": 1,
       "rateLimit": {
@@ -47,11 +26,11 @@
     {
       "url": "https://poly-amoy-testnet.api.pocket.network",
       "tracking": "none",
-      "score": 89.3,
+      "score": 90.1,
       "alive": true,
       "latencyMs": {
-        "p50": 145,
-        "p95": 651
+        "p50": 107,
+        "p95": 440
       },
       "blockLag": 0,
       "rateLimit": {
@@ -59,7 +38,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 67
       },
@@ -71,8 +50,8 @@
       "score": 82,
       "alive": true,
       "latencyMs": {
-        "p50": 63,
-        "p95": 341
+        "p50": 18,
+        "p95": 204
       },
       "blockLag": 1,
       "rateLimit": {
@@ -83,6 +62,27 @@
         "latency": 100,
         "freshness": 90,
         "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://polygon-amoy.drpc.org",
+      "tracking": "none",
+      "score": 67,
+      "alive": true,
+      "latencyMs": {
+        "p50": 17,
+        "p95": 187
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -204,7 +204,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "wrong_chain"
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://polygon-amoy.gateway.tatum.io",
