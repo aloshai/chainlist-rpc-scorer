@@ -1,7 +1,7 @@
 {
   "chainId": 84532,
   "name": "Base Sepolia Testnet",
-  "updatedAt": "2026-12-22T12:35:41.207Z",
+  "updatedAt": "2026-12-22T13:05:56.837Z",
   "rpcs": [
     {
       "url": "https://base-testnet.api.pocket.network",
@@ -9,7 +9,7 @@
       "score": 89.3,
       "alive": true,
       "latencyMs": {
-        "p50": 133,
+        "p50": 131,
         "p95": 559
       },
       "blockLag": 0,
@@ -27,40 +27,40 @@
     {
       "url": "https://base-sepolia.rpc.sentio.xyz",
       "tracking": "limited",
-      "score": 85,
+      "score": 88,
       "alive": true,
       "latencyMs": {
-        "p50": 75,
-        "p95": 83
+        "p50": 82,
+        "p95": 125
       },
-      "blockLag": 5,
+      "blockLag": 4,
       "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
+        "sustainableRps": 35,
+        "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 50,
+        "freshness": 60,
         "rateLimit": 100
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
       "url": "https://base-sepolia-rpc.publicnode.com",
-      "score": 85,
+      "score": 88,
       "alive": true,
       "latencyMs": {
-        "p50": 55,
-        "p95": 127
+        "p50": 96,
+        "p95": 206
       },
-      "blockLag": 5,
+      "blockLag": 4,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 50,
+        "freshness": 60,
         "rateLimit": 100
       },
       "errorKind": null
@@ -68,52 +68,52 @@
     {
       "url": "https://base-sepolia.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 79.9,
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 59,
-        "p95": 187
+        "p50": 61,
+        "p95": 161
       },
       "blockLag": 5,
-      "rateLimit": {
-        "sustainableRps": 25,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 50,
-        "rateLimit": 83
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://sepolia.base.org",
-      "score": 73,
-      "alive": true,
-      "latencyMs": {
-        "p50": 45,
-        "p95": 167
-      },
-      "blockLag": 4,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 60,
+        "freshness": 50,
         "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://sepolia.base.org",
+      "score": 64.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 47,
+        "p95": 79
+      },
+      "blockLag": 5,
+      "rateLimit": {
+        "sustainableRps": 10,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 50,
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://base-sepolia.api.onfinality.io/public",
       "tracking": "limited",
-      "score": 51.2,
+      "score": 52,
       "alive": true,
       "latencyMs": {
-        "p50": 139,
-        "p95": 139
+        "p50": 83,
+        "p95": 83
       },
       "blockLag": 6,
       "rateLimit": {
@@ -121,7 +121,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 40,
         "rateLimit": 0
       },
@@ -130,14 +130,20 @@
     {
       "url": "https://base-sepolia.drpc.org",
       "tracking": "none",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
+      "score": 49,
+      "alive": true,
+      "latencyMs": {
+        "p50": 34,
+        "p95": 34
+      },
+      "blockLag": 7,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
       "subScores": {
-        "latency": 0,
-        "freshness": 0,
+        "latency": 100,
+        "freshness": 30,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
