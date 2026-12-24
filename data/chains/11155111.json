@@ -1,16 +1,15 @@
 {
   "chainId": 11155111,
   "name": "Ethereum Sepolia",
-  "updatedAt": "2026-12-24T00:43:38.259Z",
+  "updatedAt": "2026-12-24T01:06:24.184Z",
   "rpcs": [
     {
-      "url": "https://ethereum-sepolia-rpc.publicnode.com",
-      "tracking": "none",
-      "score": 100,
+      "url": "https://rpc.sepolia.ethpandaops.io",
+      "score": 99.2,
       "alive": true,
       "latencyMs": {
-        "p50": 99,
-        "p95": 119
+        "p50": 145,
+        "p95": 145
       },
       "blockLag": 0,
       "rateLimit": {
@@ -18,20 +17,20 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 100,
+        "latency": 98,
         "freshness": 100,
         "rateLimit": 100
       },
-      "errorKind": null
+      "errorKind": "rate_limit"
     },
     {
-      "url": "https://sepolia.rpc.sentio.xyz",
-      "tracking": "limited",
+      "url": "https://ethereum-sepolia-rpc.publicnode.com",
+      "tracking": "none",
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 32,
-        "p95": 37
+        "p50": 70,
+        "p95": 142
       },
       "blockLag": 1,
       "rateLimit": {
@@ -46,33 +45,34 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.sepolia.ethpandaops.io",
-      "score": 93.3,
+      "url": "https://sepolia.rpc.sentio.xyz",
+      "tracking": "limited",
+      "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 181,
-        "p95": 189
+        "p50": 61,
+        "p95": 62
       },
-      "blockLag": 0,
+      "blockLag": 1,
       "rateLimit": {
-        "sustainableRps": 25,
-        "throttled": true
+        "sustainableRps": 40,
+        "throttled": false
       },
       "subScores": {
-        "latency": 96,
-        "freshness": 100,
-        "rateLimit": 83
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 100
       },
-      "errorKind": "rate_limit"
+      "errorKind": null
     },
     {
-      "url": "https://xrpc.cl/sepolia",
+      "url": "https://eth-sepolia-testnet.api.pocket.network",
       "tracking": "none",
-      "score": 86.9,
+      "score": 89.7,
       "alive": true,
       "latencyMs": {
-        "p50": 248,
-        "p95": 381
+        "p50": 118,
+        "p95": 525
       },
       "blockLag": 0,
       "rateLimit": {
@@ -80,20 +80,20 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 92,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 67
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://eth-sepolia-testnet.api.pocket.network",
+      "url": "https://xrpc.cl/sepolia",
       "tracking": "none",
-      "score": 86.1,
+      "score": 84.9,
       "alive": true,
       "latencyMs": {
-        "p50": 282,
-        "p95": 683
+        "p50": 343,
+        "p95": 510
       },
       "blockLag": 0,
       "rateLimit": {
@@ -101,7 +101,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 90,
+        "latency": 87,
         "freshness": 100,
         "rateLimit": 67
       },
@@ -109,11 +109,11 @@
     },
     {
       "url": "https://api.blockvectra.com/v1/eth_sepolia/public",
-      "score": 77.9,
+      "score": 79.1,
       "alive": true,
       "latencyMs": {
-        "p50": 196,
-        "p95": 204
+        "p50": 144,
+        "p95": 314
       },
       "blockLag": 0,
       "rateLimit": {
@@ -121,29 +121,50 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 95,
+        "latency": 98,
         "freshness": 100,
         "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://sepolia.gateway.tenderly.co",
-      "tracking": "yes",
-      "score": 75.1,
+      "url": "https://api.zan.top/eth-sepolia",
+      "tracking": "limited",
+      "score": 72.7,
       "alive": true,
       "latencyMs": {
-        "p50": 84,
-        "p95": 115
+        "p50": 216,
+        "p95": 1097
       },
       "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 94,
+        "freshness": 100,
+        "rateLimit": 17
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://sepolia.gateway.tenderly.co",
+      "tracking": "yes",
+      "score": 72.1,
+      "alive": true,
+      "latencyMs": {
+        "p50": 40,
+        "p95": 163
+      },
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 100,
+        "freshness": 90,
         "rateLimit": 17
       },
       "errorKind": "rate_limit"
@@ -151,20 +172,20 @@
     {
       "url": "https://gateway.tenderly.co/public/sepolia",
       "tracking": "yes",
-      "score": 75.1,
+      "score": 72.1,
       "alive": true,
       "latencyMs": {
-        "p50": 86,
-        "p95": 125
+        "p50": 36,
+        "p95": 159
       },
-      "blockLag": 0,
+      "blockLag": 1,
       "rateLimit": {
         "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 100,
+        "freshness": 90,
         "rateLimit": 17
       },
       "errorKind": "rate_limit"
@@ -172,21 +193,21 @@
     {
       "url": "https://ethereum-sepolia.rpc.thyme.sh/public",
       "tracking": "none",
-      "score": 73.9,
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 156,
-        "p95": 466
+        "p50": 105,
+        "p95": 401
       },
       "blockLag": 0,
       "rateLimit": {
-        "sustainableRps": 5,
+        "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 97,
+        "latency": 100,
         "freshness": 100,
-        "rateLimit": 17
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
@@ -195,8 +216,8 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 45,
-        "p95": 53
+        "p50": 28,
+        "p95": 28
       },
       "blockLag": 0,
       "rateLimit": {
@@ -254,21 +275,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://api.zan.top/eth-sepolia",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rpc_error"
     },
     {
       "url": "https://eth-sepolia.api.onfinality.io/public",
