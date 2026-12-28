@@ -1,15 +1,15 @@
 {
   "chainId": 11155420,
   "name": "OP Sepolia Testnet",
-  "updatedAt": "2026-12-28T20:33:45.914Z",
+  "updatedAt": "2026-12-28T21:05:15.205Z",
   "rpcs": [
     {
       "url": "https://sepolia.optimism.io",
-      "score": 98.4,
+      "score": 99.6,
       "alive": true,
       "latencyMs": {
-        "p50": 178,
-        "p95": 219
+        "p50": 115,
+        "p95": 259
       },
       "blockLag": 0,
       "rateLimit": {
@@ -17,40 +17,61 @@
         "throttled": false
       },
       "subScores": {
-        "latency": 96,
+        "latency": 99,
         "freshness": 100,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
-      "url": "https://optimism-sepolia.gateway.tenderly.co",
-      "tracking": "yes",
-      "score": 76.9,
+      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "score": 85,
       "alive": true,
       "latencyMs": {
-        "p50": 86,
-        "p95": 131
+        "p50": 80,
+        "p95": 290
       },
-      "blockLag": 1,
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 15,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 100,
+        "rateLimit": 50
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://optimism-sepolia.gateway.tenderly.co",
+      "tracking": "yes",
+      "score": 79.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 15,
+        "p95": 184
+      },
+      "blockLag": 0,
       "rateLimit": {
         "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
-        "freshness": 90,
+        "freshness": 100,
         "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://optimism-sepolia-rpc.blockreq.com/v1/rpc/public",
+      "url": "https://api.zan.top/opt-sepolia",
+      "tracking": "limited",
       "score": 67.2,
       "alive": true,
       "latencyMs": {
-        "p50": 239,
-        "p95": 273
+        "p50": 230,
+        "p95": 230
       },
       "blockLag": 0,
       "rateLimit": {
@@ -60,27 +81,6 @@
       "subScores": {
         "latency": 93,
         "freshness": 100,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://api.zan.top/opt-sepolia",
-      "tracking": "limited",
-      "score": 65.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 178,
-        "p95": 178
-      },
-      "blockLag": 1,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 90,
         "rateLimit": 0
       },
       "errorKind": "rate_limit"
