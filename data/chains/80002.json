@@ -1,15 +1,15 @@
 {
   "chainId": 80002,
   "name": "Amoy",
-  "updatedAt": "2026-12-28T15:33:40.403Z",
+  "updatedAt": "2026-12-28T16:06:16.521Z",
   "rpcs": [
     {
       "url": "https://polygon-amoy-bor-rpc.publicnode.com",
       "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 65,
-        "p95": 109
+        "p50": 30,
+        "p95": 97
       },
       "blockLag": 1,
       "rateLimit": {
@@ -26,11 +26,11 @@
     {
       "url": "https://poly-amoy-testnet.api.pocket.network",
       "tracking": "none",
-      "score": 89.3,
+      "score": 90.1,
       "alive": true,
       "latencyMs": {
-        "p50": 133,
-        "p95": 607
+        "p50": 99,
+        "p95": 660
       },
       "blockLag": 0,
       "rateLimit": {
@@ -38,7 +38,7 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 98,
+        "latency": 100,
         "freshness": 100,
         "rateLimit": 67
       },
@@ -47,32 +47,53 @@
     {
       "url": "https://polygon-amoy.gateway.tenderly.co",
       "tracking": "yes",
-      "score": 82,
+      "score": 76.9,
       "alive": true,
       "latencyMs": {
-        "p50": 54,
-        "p95": 369
+        "p50": 15,
+        "p95": 175
       },
       "blockLag": 1,
       "rateLimit": {
-        "sustainableRps": 15,
+        "sustainableRps": 10,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 90,
-        "rateLimit": 50
+        "rateLimit": 33
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://api.zan.top/polygon-amoy",
       "tracking": "limited",
-      "score": 64.6,
+      "score": 67.2,
       "alive": true,
       "latencyMs": {
-        "p50": 206,
-        "p95": 206
+        "p50": 238,
+        "p95": 1100
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 93,
+        "freshness": 100,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://lb.routeme.sh/rpc/evm/80002",
+      "tracking": "limited",
+      "score": 57.8,
+      "alive": true,
+      "latencyMs": {
+        "p50": 540,
+        "p95": 540
       },
       "blockLag": 1,
       "rateLimit": {
@@ -80,50 +101,9 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
+        "latency": 77,
         "freshness": 90,
         "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://polygon-amoy.drpc.org",
-      "tracking": "none",
-      "score": 64,
-      "alive": true,
-      "latencyMs": {
-        "p50": 36,
-        "p95": 36
-      },
-      "blockLag": 2,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 80,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
-      "score": 57.2,
-      "alive": true,
-      "latencyMs": {
-        "p50": 132,
-        "p95": 142
-      },
-      "blockLag": 9,
-      "rateLimit": {
-        "sustainableRps": 15,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 98,
-        "freshness": 10,
-        "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
@@ -158,6 +138,21 @@
       "errorKind": "network"
     },
     {
+      "url": "https://polygon-amoy.drpc.org",
+      "tracking": "none",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://polygon-amoy.rpc.thyme.sh/public",
       "tracking": "none",
       "score": 0,
@@ -171,21 +166,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://lb.routeme.sh/rpc/evm/80002",
-      "tracking": "limited",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://polygon-amoy.blockpi.network/v1/rpc/private",
@@ -230,7 +210,7 @@
         "freshness": 0,
         "rateLimit": 0
       },
-      "errorKind": "rate_limit"
+      "errorKind": "wrong_chain"
     },
     {
       "url": "https://polygon-amoy.gateway.tatum.io",
@@ -260,6 +240,20 @@
         "rateLimit": 0
       },
       "errorKind": "network"
+    },
+    {
+      "url": "https://polygon-amoy-rpc.blockreq.com/v1/rpc/public",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
     }
   ]
 }
