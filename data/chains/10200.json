@@ -1,7 +1,7 @@
 {
   "chainId": 10200,
   "name": "Gnosis Chiado Testnet",
-  "updatedAt": "2026-12-30T20:33:32.479Z",
+  "updatedAt": "2026-12-30T21:05:47.888Z",
   "rpcs": [
     {
       "url": "https://gnosis-chiado-rpc.publicnode.com",
@@ -9,8 +9,8 @@
       "score": 100,
       "alive": true,
       "latencyMs": {
-        "p50": 102,
-        "p95": 119
+        "p50": 96,
+        "p95": 185
       },
       "blockLag": 0,
       "rateLimit": {
@@ -25,65 +25,65 @@
       "errorKind": null
     },
     {
-      "url": "https://rpc.chiado.gnosis.gateway.fm",
-      "tracking": "yes",
-      "score": 98,
+      "url": "https://gnosis-chiado-rpc.blockreq.com/v1/rpc/public",
+      "score": 88.9,
       "alive": true,
       "latencyMs": {
-        "p50": 190,
-        "p95": 316
+        "p50": 79,
+        "p95": 161
       },
-      "blockLag": 0,
+      "blockLag": 2,
+      "rateLimit": {
+        "sustainableRps": 25,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 80,
+        "rateLimit": 83
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.chiado.gnosis.gateway.fm",
+      "tracking": "yes",
+      "score": 87.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 125,
+        "p95": 189
+      },
+      "blockLag": 4,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 100,
+        "latency": 99,
+        "freshness": 60,
         "rateLimit": 100
       },
       "errorKind": null
     },
     {
       "url": "https://rpc.chiadochain.net",
-      "score": 98,
+      "score": 87.2,
       "alive": true,
       "latencyMs": {
-        "p50": 189,
-        "p95": 301
+        "p50": 129,
+        "p95": 216
       },
-      "blockLag": 0,
+      "blockLag": 4,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
       },
       "subScores": {
-        "latency": 95,
-        "freshness": 100,
+        "latency": 98,
+        "freshness": 60,
         "rateLimit": 100
       },
       "errorKind": null
-    },
-    {
-      "url": "https://gnosis-chiado.drpc.org",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 49,
-        "p95": 59
-      },
-      "blockLag": 0,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 100,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://lb.routeme.sh/rpc/evm/10200",
@@ -101,7 +101,7 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://gnosis-chiado-rpc.blockreq.com/v1/rpc/public",
+      "url": "https://gnosis-chiado.drpc.org",
       "score": 0,
       "alive": false,
       "latencyMs": null,
