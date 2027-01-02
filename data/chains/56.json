@@ -1,15 +1,37 @@
 {
   "chainId": 56,
   "name": "BNB Smart Chain Mainnet",
-  "updatedAt": "2027-01-02T08:33:18.491Z",
+  "updatedAt": "2027-01-02T09:05:33.158Z",
   "rpcs": [
     {
-      "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
-      "score": 82,
+      "url": "https://api.blockvectra.com/v1/bsc_mainnet/public",
+      "tracking": "limited",
+      "score": 97,
       "alive": true,
       "latencyMs": {
-        "p50": 96,
-        "p95": 1588
+        "p50": 35,
+        "p95": 35
+      },
+      "blockLag": 1,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 90,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc.driftguard.live/bsc",
+      "tracking": "none",
+      "score": 81.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 117,
+        "p95": 156
       },
       "blockLag": 1,
       "rateLimit": {
@@ -17,20 +39,41 @@
         "throttled": true
       },
       "subScores": {
-        "latency": 100,
+        "latency": 99,
         "freshness": 90,
         "rateLimit": 50
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://api.blockvectra.com/v1/bsc_mainnet/public",
+      "url": "https://bsc.api.pocket.network",
+      "tracking": "none",
+      "score": 79.5,
+      "alive": true,
+      "latencyMs": {
+        "p50": 174,
+        "p95": 1136
+      },
+      "blockLag": 3,
+      "rateLimit": {
+        "sustainableRps": 20,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 96,
+        "freshness": 70,
+        "rateLimit": 67
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://bsc.rpc.sentio.xyz",
       "tracking": "limited",
       "score": 76,
       "alive": true,
       "latencyMs": {
-        "p50": 35,
-        "p95": 35
+        "p50": 54,
+        "p95": 68
       },
       "blockLag": 8,
       "rateLimit": {
@@ -45,25 +88,46 @@
       "errorKind": null
     },
     {
-      "url": "https://56.rpc.thirdweb.com",
-      "tracking": "yes",
-      "score": 75.1,
+      "url": "https://bsc.blockrazor.xyz/fullprivacy",
+      "tracking": "none",
+      "score": 73,
       "alive": true,
       "latencyMs": {
-        "p50": 49,
-        "p95": 1057
+        "p50": 63,
+        "p95": 69
       },
-      "blockLag": 0,
+      "blockLag": 9,
       "rateLimit": {
-        "sustainableRps": 5,
-        "throttled": true
+        "sustainableRps": 40,
+        "throttled": false
       },
       "subScores": {
         "latency": 100,
-        "freshness": 100,
-        "rateLimit": 17
+        "freshness": 10,
+        "rateLimit": 100
       },
-      "errorKind": "rate_limit"
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc.blockrazor.xyz/maxbackrun",
+      "tracking": "none",
+      "score": 73,
+      "alive": true,
+      "latencyMs": {
+        "p50": 63,
+        "p95": 70
+      },
+      "blockLag": 9,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 10,
+        "rateLimit": 100
+      },
+      "errorKind": null
     },
     {
       "url": "https://bsc-rpc.publicnode.com",
@@ -71,10 +135,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 91,
-        "p95": 355
+        "p50": 90,
+        "p95": 231
       },
-      "blockLag": 30,
+      "blockLag": 13,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -93,51 +157,9 @@
       "alive": true,
       "latencyMs": {
         "p50": 63,
-        "p95": 63
+        "p95": 68
       },
-      "blockLag": 25,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc.blockrazor.xyz/fullprivacy",
-      "tracking": "none",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 64,
-        "p95": 67
-      },
-      "blockLag": 23,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc.blockrazor.xyz/maxbackrun",
-      "tracking": "none",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 63,
-        "p95": 86
-      },
-      "blockLag": 24,
+      "blockLag": 10,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -155,52 +177,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 27,
-        "p95": 448
+        "p50": 28,
+        "p95": 542
       },
-      "blockLag": 59,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://rpc-bsc.48.club",
-      "tracking": "limited",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 82,
-        "p95": 678
-      },
-      "blockLag": 42,
-      "rateLimit": {
-        "sustainableRps": 30,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://bsc.rpc.sentio.xyz",
-      "tracking": "limited",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 53,
-        "p95": 60
-      },
-      "blockLag": 12,
+      "blockLag": 44,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -218,31 +198,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 57,
+        "p50": 58,
         "p95": 58
       },
-      "blockLag": 31,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc.rpc.blxrbdn.com",
-      "tracking": "yes",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 52,
-        "p95": 53
-      },
-      "blockLag": 31,
+      "blockLag": 15,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -259,10 +218,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 57,
-        "p95": 58
+        "p50": 58,
+        "p95": 61
       },
-      "blockLag": 59,
+      "blockLag": 44,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -279,10 +238,10 @@
       "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 58,
+        "p50": 59,
         "p95": 60
       },
-      "blockLag": 59,
+      "blockLag": 44,
       "rateLimit": {
         "sustainableRps": 40,
         "throttled": false
@@ -296,206 +255,6 @@
     },
     {
       "url": "https://bsc-dataseed1.ninicoin.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 58,
-        "p95": 73
-      },
-      "blockLag": 59,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed2.defibit.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 58,
-        "p95": 59
-      },
-      "blockLag": 58,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed3.defibit.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 60,
-        "p95": 62
-      },
-      "blockLag": 58,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed4.defibit.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 61,
-        "p95": 68
-      },
-      "blockLag": 57,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed2.ninicoin.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 58,
-        "p95": 69
-      },
-      "blockLag": 53,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed3.ninicoin.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 58,
-        "p95": 58
-      },
-      "blockLag": 47,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed4.ninicoin.io",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 58,
-        "p95": 63
-      },
-      "blockLag": 45,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed1.bnbchain.org",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 55,
-        "p95": 56
-      },
-      "blockLag": 45,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed2.bnbchain.org",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 57,
-        "p95": 58
-      },
-      "blockLag": 44,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed3.bnbchain.org",
-      "score": 70,
-      "alive": true,
-      "latencyMs": {
-        "p50": 57,
-        "p95": 61
-      },
-      "blockLag": 44,
-      "rateLimit": {
-        "sustainableRps": 40,
-        "throttled": false
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 0,
-        "rateLimit": 100
-      },
-      "errorKind": null
-    },
-    {
-      "url": "https://bsc-dataseed4.bnbchain.org",
       "score": 70,
       "alive": true,
       "latencyMs": {
@@ -515,36 +274,278 @@
       "errorKind": null
     },
     {
-      "url": "https://bsc.api.pocket.network",
-      "tracking": "none",
-      "score": 58.9,
+      "url": "https://bsc-dataseed2.defibit.io",
+      "score": 70,
       "alive": true,
       "latencyMs": {
-        "p50": 160,
-        "p95": 1373
+        "p50": 58,
+        "p95": 105
       },
-      "blockLag": 17,
+      "blockLag": 43,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed3.defibit.io",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 60,
+        "p95": 77
+      },
+      "blockLag": 42,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed4.defibit.io",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 64,
+        "p95": 107
+      },
+      "blockLag": 42,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed2.ninicoin.io",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 76,
+        "p95": 82
+      },
+      "blockLag": 40,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed3.ninicoin.io",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 59,
+        "p95": 65
+      },
+      "blockLag": 31,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed4.ninicoin.io",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 58,
+        "p95": 59
+      },
+      "blockLag": 29,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed1.bnbchain.org",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 57,
+        "p95": 66
+      },
+      "blockLag": 28,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed2.bnbchain.org",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 59,
+        "p95": 69
+      },
+      "blockLag": 28,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed3.bnbchain.org",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 58,
+        "p95": 63
+      },
+      "blockLag": 27,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://bsc-dataseed4.bnbchain.org",
+      "score": 70,
+      "alive": true,
+      "latencyMs": {
+        "p50": 62,
+        "p95": 70
+      },
+      "blockLag": 27,
+      "rateLimit": {
+        "sustainableRps": 40,
+        "throttled": false
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 100
+      },
+      "errorKind": null
+    },
+    {
+      "url": "https://rpc-bsc.48.club",
+      "tracking": "limited",
+      "score": 64.9,
+      "alive": true,
+      "latencyMs": {
+        "p50": 84,
+        "p95": 491
+      },
+      "blockLag": 25,
+      "rateLimit": {
+        "sustainableRps": 25,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 100,
+        "freshness": 0,
+        "rateLimit": 83
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://bsc.rpc.blxrbdn.com",
+      "tracking": "yes",
+      "score": 60.1,
+      "alive": true,
+      "latencyMs": {
+        "p50": 50,
+        "p95": 54
+      },
+      "blockLag": 15,
       "rateLimit": {
         "sustainableRps": 20,
         "throttled": true
       },
       "subScores": {
-        "latency": 97,
+        "latency": 100,
         "freshness": 0,
         "rateLimit": 67
       },
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc.driftguard.live/bsc",
+      "url": "https://public-bsc-mainnet.fastnode.io",
+      "tracking": "none",
+      "score": 55.5,
+      "alive": true,
+      "latencyMs": {
+        "p50": 185,
+        "p95": 455
+      },
+      "blockLag": 6,
+      "rateLimit": {
+        "sustainableRps": 5,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 96,
+        "freshness": 40,
+        "rateLimit": 17
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://public.1rpc.io/bnb",
       "tracking": "none",
       "score": 55,
       "alive": true,
       "latencyMs": {
-        "p50": 92,
-        "p95": 105
+        "p50": 100,
+        "p95": 492
       },
-      "blockLag": 13,
+      "blockLag": 17,
       "rateLimit": {
         "sustainableRps": 15,
         "throttled": true
@@ -557,36 +558,15 @@
       "errorKind": "rate_limit"
     },
     {
-      "url": "https://rpc-bsc.blockmachine.io",
-      "tracking": "none",
-      "score": 52,
-      "alive": true,
-      "latencyMs": {
-        "p50": 89,
-        "p95": 89
-      },
-      "blockLag": 6,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 100,
-        "freshness": 40,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
       "url": "https://0.48.club",
       "tracking": "limited",
       "score": 49.9,
       "alive": true,
       "latencyMs": {
-        "p50": 83,
-        "p95": 1154
+        "p50": 85,
+        "p95": 544
       },
-      "blockLag": 35,
+      "blockLag": 22,
       "rateLimit": {
         "sustainableRps": 10,
         "throttled": true
@@ -595,130 +575,67 @@
         "latency": 100,
         "freshness": 0,
         "rateLimit": 33
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc-bsc.blockmachine.io",
+      "tracking": "none",
+      "score": 47.6,
+      "alive": true,
+      "latencyMs": {
+        "p50": 1168,
+        "p95": 1168
+      },
+      "blockLag": 0,
+      "rateLimit": {
+        "sustainableRps": 0,
+        "throttled": true
+      },
+      "subScores": {
+        "latency": 44,
+        "freshness": 100,
+        "rateLimit": 0
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://bsc-mainnet.public.blastapi.io",
       "tracking": "limited",
-      "score": 49.9,
+      "score": 45.1,
       "alive": true,
       "latencyMs": {
-        "p50": 88,
-        "p95": 470
+        "p50": 87,
+        "p95": 210
       },
-      "blockLag": 30,
+      "blockLag": 13,
       "rateLimit": {
-        "sustainableRps": 10,
+        "sustainableRps": 5,
         "throttled": true
       },
       "subScores": {
         "latency": 100,
         "freshness": 0,
-        "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://public-bsc-mainnet.fastnode.io",
-      "tracking": "none",
-      "score": 47.9,
-      "alive": true,
-      "latencyMs": {
-        "p50": 187,
-        "p95": 806
-      },
-      "blockLag": 16,
-      "rateLimit": {
-        "sustainableRps": 10,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 95,
-        "freshness": 0,
-        "rateLimit": 33
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://api.zan.top/bsc-mainnet",
-      "tracking": "limited",
-      "score": 38.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 183,
-        "p95": 183
-      },
-      "blockLag": 29,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://rpc.swiftnodes.io/rpc/bsc",
-      "tracking": "limited",
-      "score": 38.4,
-      "alive": true,
-      "latencyMs": {
-        "p50": 169,
-        "p95": 169
-      },
-      "blockLag": 13,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 96,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
-    },
-    {
-      "url": "https://public-bsc.nownodes.io",
-      "tracking": "yes",
-      "score": 38,
-      "alive": true,
-      "latencyMs": {
-        "p50": 201,
-        "p95": 337
-      },
-      "blockLag": 24,
-      "rateLimit": {
-        "sustainableRps": 0,
-        "throttled": true
-      },
-      "subScores": {
-        "latency": 95,
-        "freshness": 0,
-        "rateLimit": 0
+        "rateLimit": 17
       },
       "errorKind": "rate_limit"
     },
     {
       "url": "https://xrpc.cl/bsc",
       "tracking": "none",
-      "score": 37.6,
+      "score": 38.8,
       "alive": true,
       "latencyMs": {
-        "p50": 210,
-        "p95": 210
+        "p50": 154,
+        "p95": 159
       },
-      "blockLag": 65,
+      "blockLag": 45,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
+        "latency": 97,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -727,19 +644,19 @@
     {
       "url": "https://bsc.meowrpc.com",
       "tracking": "none",
-      "score": 37.6,
+      "score": 38,
       "alive": true,
       "latencyMs": {
-        "p50": 215,
-        "p95": 215
+        "p50": 191,
+        "p95": 191
       },
-      "blockLag": 29,
+      "blockLag": 12,
       "rateLimit": {
         "sustainableRps": 0,
         "throttled": true
       },
       "subScores": {
-        "latency": 94,
+        "latency": 95,
         "freshness": 0,
         "rateLimit": 0
       },
@@ -759,21 +676,6 @@
         "rateLimit": 0
       },
       "errorKind": "network"
-    },
-    {
-      "url": "https://public.1rpc.io/bnb",
-      "tracking": "none",
-      "score": 0,
-      "alive": false,
-      "latencyMs": null,
-      "blockLag": null,
-      "rateLimit": null,
-      "subScores": {
-        "latency": 0,
-        "freshness": 0,
-        "rateLimit": 0
-      },
-      "errorKind": "rate_limit"
     },
     {
       "url": "https://bsc.drpc.org",
@@ -881,6 +783,21 @@
       "errorKind": "rate_limit"
     },
     {
+      "url": "https://api.zan.top/bsc-mainnet",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://rpc.owlracle.info/bsc/70d38ce1826c4a60bb2a8e05a6c8b20f",
       "tracking": "limited",
       "score": 0,
@@ -897,6 +814,21 @@
     },
     {
       "url": "https://api-bsc-mainnet-full.n.dwellir.com/2ccf18bf-2916-4198-8856-42172854353c",
+      "tracking": "limited",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://rpc.swiftnodes.io/rpc/bsc",
       "tracking": "limited",
       "score": 0,
       "alive": false,
@@ -971,6 +903,36 @@
       "errorKind": "rate_limit"
     },
     {
+      "url": "https://public-bsc.nownodes.io",
+      "tracking": "yes",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
+      "url": "https://56.rpc.thirdweb.com",
+      "tracking": "yes",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
+    },
+    {
       "url": "https://bsc-rpc-public.chainpulse.cc",
       "score": 0,
       "alive": false,
@@ -983,6 +945,20 @@
         "rateLimit": 0
       },
       "errorKind": "timeout"
+    },
+    {
+      "url": "https://bsc-rpc.blockreq.com/v1/rpc/public",
+      "score": 0,
+      "alive": false,
+      "latencyMs": null,
+      "blockLag": null,
+      "rateLimit": null,
+      "subScores": {
+        "latency": 0,
+        "freshness": 0,
+        "rateLimit": 0
+      },
+      "errorKind": "rate_limit"
     }
   ]
 }
